@@ -101,6 +101,12 @@ select.sort{padding:11px 14px;border-radius:999px;border:1px solid var(--line);b
 .reveal{opacity:0;transform:translateY(34px)}
 .reveal.in{opacity:1;transform:translateY(0);transition:opacity .7s,transform .7s}
 .empty{display:none;text-align:center;color:var(--muted);padding:38px 16px;font-size:15px}
+.play-tile{height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.play-tile .emo{font-size:52px;animation:floaty 3s ease-in-out infinite;line-height:1.15}
+.play-tile .ini{font-size:30px;font-weight:900;letter-spacing:2px}
+.free-badge{position:absolute;top:12px;right:12px;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:4px 11px;background:#128c4b;color:#fff;z-index:2}
+.play-note{background:var(--surface);border:1px dashed var(--a2);border-radius:16px;padding:14px 18px;color:var(--muted);font-size:14px;margin-bottom:20px}
+.mtile{display:none;height:200px;align-items:center;justify-content:center;font-size:84px;color:#fff}
 .soon-card .imgwrap{height:150px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3));background-size:260% 260%;animation:gradShift 6s ease infinite}
 .soon-card .imgwrap span{animation:floaty 3s ease-in-out infinite;display:block}
 .remind{flex:1;text-align:center;background:#128c4b;color:#fff;font-weight:800;font-size:14.5px;text-decoration:none;border-radius:13px;padding:12px 8px;transition:.25s}
@@ -152,7 +158,7 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
 <nav><div class="nav-in">
   <a class="brand" href="#atas"><span class="dot">A</span>Arul Young Prod</a>
   <div class="nav-links">
-    <a href="#aplikasi">Aplikasi</a><a href="#segera">Segera Hadir</a><a href="#instal">Cara Instal</a><a href="#faq">FAQ</a><a href="#bagikan">Bagikan</a>
+    <a href="#aplikasi">Aplikasi</a><a href="#playstore">Play Store</a><a href="#segera">Segera Hadir</a><a href="#instal">Cara Instal</a><a href="#faq">FAQ</a><a href="#bagikan">Bagikan</a>
   </div>
   <button class="icon-btn" id="modeBtn" title="Mode terang/gelap">🌙 Gelap</button>
   <button class="icon-btn" id="animBtn" title="Animasi nyala/mati">✨ Animasi</button>
@@ -166,6 +172,7 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
   <div class="stats">
     <div class="stat"><b><span class="count" data-to="3">0</span></b><span>Aplikasi Siap Unduh</span></div>
     <div class="stat"><b><span class="count" data-to="100">0</span>%</b><span>Gratis</span></div>
+    <div class="stat"><b><span class="count" data-to="21">0</span></b><span>Total Katalog</span></div>
     <div class="stat"><b>8.0+</b><span>Versi Android</span></div>
   </div>
   <div class="hero-cta">
@@ -190,6 +197,7 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
       <button class="chip" data-filter="islami">🕌 Islami</button>
       <button class="chip" data-filter="game">🎮 Game</button>
       <button class="chip" data-filter="segera">🚀 Segera Hadir</button>
+      <button class="chip" data-filter="playstore">▶ Play Store</button>
     </div>
     <div class="search"><input id="searchBox" type="search" placeholder="Cari aplikasi…" aria-label="Cari aplikasi"></div>
     <select class="sort" id="sortSel" aria-label="Urutkan">
@@ -201,6 +209,21 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
   </div>
   <div class="grid" id="appGrid"></div>
   <div class="empty" id="emptyMsg">😅 Tidak ada aplikasi yang cocok. Coba kata kunci lain ya.</div>
+</section>
+
+<section id="playstore">
+  <h2>Game &amp; Aplikasi Populer <span class="grad-text">dari Play Store</span></h2>
+  <p class="sub">Pilihan game dan aplikasi gratis terpopuler — tombolnya langsung menuju halaman resminya di Google Play.</p>
+  <div class="play-note">ℹ️ Aplikasi pihak ketiga — unduh resmi &amp; aman langsung dari Google Play Store. Nama aplikasi milik pengembang masing-masing.</div>
+  <div class="toolbar">
+    <div class="chips" id="playChips">
+      <button class="chip active" data-pfilter="semua">▶ Semua Play Store</button>
+      <button class="chip" data-pfilter="game">🎮 Game Populer</button>
+      <button class="chip" data-pfilter="aplikasi">📱 Aplikasi Populer</button>
+    </div>
+  </div>
+  <div class="grid" id="playGrid"></div>
+  <div class="empty" id="playEmpty">😅 Tidak ada yang cocok di katalog Play Store. Coba kata kunci lain ya.</div>
 </section>
 
 <section id="segera">
@@ -244,7 +267,7 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
 
 <button id="toTop" title="Kembali ke atas" aria-label="Kembali ke atas">⬆</button>
 <div class="modal-bg" id="modalBg"><div class="modal" role="dialog" aria-modal="true">
-  <div class="mwrap"><img id="mImg" alt=""><button class="mclose" id="mClose" aria-label="Tutup">✕</button></div>
+  <div class="mwrap"><div class="mtile" id="mTile"></div><img id="mImg" alt=""><button class="mclose" id="mClose" aria-label="Tutup">✕</button></div>
   <div class="mbody">
     <h3 id="mTitle"></h3><div class="meta" id="mMeta"></div>
     <p class="desc" id="mDesc"></p><ul class="feat" id="mFeat"></ul>
@@ -274,6 +297,27 @@ var APPS=[
  feat:["Lawan bot + mabar Bluetooth 2 pemain","8 skin & 4 latar arena","Musik dan efek suara seru","Ringan, lancar di HP kentang"],
  url:"https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Pepet-Cacing-By-Arul.apk"}
 ];
+var PLAY=[
+{name:"Mobile Legends: Bang Bang",dev:"Moonton",cat:"MOBA",kind:"game",emo:"⚔️",ini:"ML",g:"linear-gradient(135deg,#2563eb,#06b6d4)",iap:1,desc:"Game MOBA 5v5 paling populer di Indonesia — pilih hero, susun strategi, dan hancurkan turret lawan bareng tim.",pkg:"com.mobile.legends"},
+{name:"Free Fire",dev:"Garena",cat:"Battle Royale",kind:"game",emo:"🔥",ini:"FF",g:"linear-gradient(135deg,#f97316,#dc2626)",iap:1,desc:"Battle royale cepat 10 menit: terjun, cari senjata, dan jadi yang terakhir bertahan. Ringan di banyak HP.",pkg:"com.dts.freefireth"},
+{name:"PUBG Mobile",dev:"Level Infinite",cat:"Battle Royale",kind:"game",emo:"🪖",ini:"PUBG",g:"linear-gradient(135deg,#eab308,#854d0e)",iap:1,desc:"Battle royale realistis dengan grafis mantap, map luas, dan mode tim yang menegangkan.",pkg:"com.tencent.ig"},
+{name:"Roblox",dev:"Roblox Corporation",cat:"Sandbox",kind:"game",emo:"🧱",ini:"R",g:"linear-gradient(135deg,#ef4444,#7f1d1d)",iap:1,desc:"Jutaan dunia buatan pemain: main, berkumpul, dan berkreasi bareng teman dalam satu platform.",pkg:"com.roblox.client"},
+{name:"Genshin Impact",dev:"HoYoverse",cat:"RPG",kind:"game",emo:"🌌",ini:"GI",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"RPG dunia terbuka anime yang luas — jelajahi Teyvat, kumpulkan karakter, dan lawan boss seru.",pkg:"com.miHoYo.GenshinImpact"},
+{name:"eFootball",dev:"Konami",cat:"Olahraga",kind:"game",emo:"⚽",ini:"eF",g:"linear-gradient(135deg,#16a34a,#065f46)",iap:1,desc:"Game sepak bola resmi Konami — bangun tim impian dan tanding online melawan pemain dunia.",pkg:"jp.konami.pesam"},
+{name:"Stumble Guys",dev:"Scopely",cat:"Party",kind:"game",emo:"🏃",ini:"SG",g:"linear-gradient(135deg,#ec4899,#f59e0b)",iap:1,desc:"Balapan rintangan kocak bareng 32 pemain — dorong, lompat, dan jangan sampai jatuh!",pkg:"com.kitkagames.fallbuddies"},
+{name:"Honor of Kings",dev:"Level Infinite",cat:"MOBA",kind:"game",emo:"👑",ini:"HoK",g:"linear-gradient(135deg,#b45309,#facc15)",iap:1,desc:"MOBA 5v5 global dengan hero legendaris dan pertandingan cepat sekitar 15 menit.",pkg:"com.levelinfinite.sgameGlobal"},
+{name:"Block Blast",dev:"Hungry Studio",cat:"Puzzle",kind:"game",emo:"🧩",ini:"BB",g:"linear-gradient(135deg,#06b6d4,#3b82f6)",iap:1,desc:"Puzzle balok santai yang bikin nagih — susun balok, ledakkan baris, kejar skor tertinggi.",pkg:"com.block.juggle"},
+{name:"Candy Crush Saga",dev:"King",cat:"Puzzle",kind:"game",emo:"🍬",ini:"CC",g:"linear-gradient(135deg,#db2777,#a855f7)",iap:1,desc:"Puzzle permen legendaris dengan ribuan level manis untuk dimainkan kapan saja.",pkg:"com.king.candycrushsaga"},
+{name:"Zenless Zone Zero",dev:"HoYoverse",cat:"RPG",kind:"game",emo:"📺",ini:"ZZZ",g:"linear-gradient(135deg,#111827,#f97316)",iap:1,desc:"Action RPG urban fantasy dari HoYoverse — bertarung cepat sebagai Proxy di New Eridu.",pkg:"com.HoYoverse.Nap"},
+{name:"WhatsApp",dev:"Meta",cat:"Chat",kind:"aplikasi",emo:"💬",ini:"WA",g:"linear-gradient(135deg,#22c55e,#128c4b)",iap:0,desc:"Chat, telepon, dan video call gratis yang dipakai hampir semua orang di Indonesia.",pkg:"com.whatsapp"},
+{name:"CapCut",dev:"Bytedance",cat:"Edit Video",kind:"aplikasi",emo:"🎬",ini:"CC",g:"linear-gradient(135deg,#0f172a,#475569)",iap:1,desc:"Edit video mudah untuk TikTok & Shorts: template, efek, teks, dan musik lengkap.",pkg:"com.lemon.lvoverseas"},
+{name:"Spotify",dev:"Spotify AB",cat:"Musik",kind:"aplikasi",emo:"🎧",ini:"S",g:"linear-gradient(135deg,#1db954,#14532d)",iap:1,desc:"Dengarkan jutaan lagu dan podcast, buat playlist, dan temukan musik baru tiap hari.",pkg:"com.spotify.music"},
+{name:"Canva",dev:"Canva",cat:"Desain",kind:"aplikasi",emo:"🎨",ini:"C",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"Desain poster, logo, dan konten media sosial dengan ribuan template siap pakai.",pkg:"com.canva.editor"},
+{name:"Duolingo",dev:"Duolingo",cat:"Belajar",kind:"aplikasi",emo:"🦉",ini:"D",g:"linear-gradient(135deg,#58cc02,#16a34a)",iap:1,desc:"Belajar bahasa asing serasa main game — pelajaran singkat yang seru setiap hari.",pkg:"com.duolingo"},
+{name:"TikTok",dev:"TikTok Pte. Ltd.",cat:"Video",kind:"aplikasi",emo:"🎵",ini:"TT",g:"linear-gradient(135deg,#111827,#ec4899)",iap:1,desc:"Video pendek tanpa henti: hiburan, tren, live, dan belanja dalam satu aplikasi.",pkg:"com.ss.android.ugc.trill"},
+{name:"Telegram",dev:"Telegram FZ-LLC",cat:"Chat",kind:"aplikasi",emo:"✈️",ini:"TG",g:"linear-gradient(135deg,#229ed9,#0369a1)",iap:1,desc:"Chat cepat dan aman dengan grup besar, channel, bot, dan kirim file ukuran besar.",pkg:"org.telegram.messenger"}
+];
+PLAY.forEach(function(a,i){a.order=100-i;a.url="https://play.google.com/store/apps/details?id="+a.pkg;a.size=0});
 var SOON=[
 {icon:"🎰",name:"PetKoPeng 999",desc:"Game hiburan koin virtual dengan 6 permainan seru, bonus harian, dan misi. Koin hanya untuk hiburan, bukan uang sungguhan."},
 {icon:"🎵",name:"Aplikasi Visualizer Musik",desc:"Visualizer musik keren untuk lagu favoritmu: banyak gaya visual, rasio 16:9 & 9:16, rekam video dan simpan gambar."},
@@ -358,14 +402,45 @@ function attachTilt(card){
     card.style.transform="perspective(800px) rotateY("+(x*9)+"deg) rotateX("+(-y*9)+"deg) translateY(-4px)";});
   card.addEventListener("pointerleave",function(){card.style.transform=""});
 }
+/* Katalog Play Store (pihak ketiga, link resmi) */
+var curPFilter="semua";
+function playCard(a){
+  var el=document.createElement("article");el.className="card reveal";
+  el.innerHTML='<div class="card-in"><div class="imgwrap"><span class="tag">'+esc(a.cat)+'</span><span class="free-badge">Gratis</span>'+
+   '<div class="play-tile" style="background:'+a.g+'"><span class="emo">'+a.emo+'</span><span class="ini">'+esc(a.ini)+'</span></div></div>'+
+   '<div class="body"><h3>'+esc(a.name)+'</h3><div class="meta">'+esc(a.dev)+' • '+esc(a.cat)+(a.iap?' • ada pembelian dalam aplikasi':'')+'</div><p>'+esc(a.desc)+'</p>'+
+   '<div class="card-btns"><a class="dl" href="'+a.url+'" target="_blank" rel="noopener">▶ Lihat di Play Store</a><button class="detail-btn" data-pdetail="'+esc(a.pkg)+'">Detail</button></div></div></div>';
+  return el;
+}
+function renderPlay(){
+  var list=PLAY.filter(function(a){
+    var okF=curPFilter==="semua"||a.kind===curPFilter;
+    var okS=(a.name+" "+a.dev+" "+a.cat+" "+a.desc).toLowerCase().indexOf(curSearch)>-1;
+    return okF&&okS;});
+  if(curSort==="nama")list.sort(function(x,y){return x.name.localeCompare(y.name)});
+  else list.sort(function(x,y){return y.order-x.order});
+  var grid=$("playGrid");grid.innerHTML="";
+  list.forEach(function(a){grid.appendChild(playCard(a))});
+  $("playEmpty").style.display=list.length?"none":"block";
+  var btns=document.querySelectorAll("[data-pdetail]");
+  for(var i=0;i<btns.length;i++)btns[i].onclick=function(){openPlayModal(this.dataset.pdetail)};
+  var cards=document.querySelectorAll("#playGrid .card");
+  for(var j=0;j<cards.length;j++)attachTilt(cards[j]);
+  observeReveals();
+}
+$("playChips").addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;
+  var all=$("playChips").querySelectorAll(".chip");for(var i=0;i<all.length;i++)all[i].classList.remove("active");
+  b.classList.add("active");curPFilter=b.dataset.pfilter;renderPlay();});
 $("chips").addEventListener("click",function(e){
   var b=e.target.closest(".chip");if(!b)return;
-  var all=document.querySelectorAll(".chip");for(var i=0;i<all.length;i++)all[i].classList.remove("active");
+  var all=$("chips").querySelectorAll(".chip");for(var i=0;i<all.length;i++)all[i].classList.remove("active");
   b.classList.add("active");curFilter=b.dataset.filter;
   if(curFilter==="segera"){$("segera").scrollIntoView({behavior:"smooth"});curFilter="semua";}
+  if(curFilter==="playstore"){$("playstore").scrollIntoView({behavior:"smooth"});curFilter="semua";}
   renderApps();});
-$("searchBox").addEventListener("input",function(){curSearch=this.value.trim().toLowerCase();renderApps()});
-$("sortSel").addEventListener("change",function(){curSort=this.value;renderApps();toast("↕ Urutan diubah")});
+$("searchBox").addEventListener("input",function(){curSearch=this.value.trim().toLowerCase();renderApps();renderPlay()});
+$("sortSel").addEventListener("change",function(){curSort=this.value;renderApps();renderPlay();toast("↕ Urutan diubah")});
 
 /* Segera hadir */
 var soonGrid=$("soonGrid");
@@ -381,6 +456,7 @@ SOON.forEach(function(s){
 var modalApp=null;
 function openModal(id){
   var a=APPS.filter(function(x){return x.id===id})[0];if(!a)return;modalApp=a;
+  $("mTile").style.display="none";$("mImg").style.display="block";$("mDl").textContent="⬇ Download APK";
   $("mImg").src=a.img;$("mImg").alt=a.alt;$("mTitle").textContent=a.name;
   $("mMeta").textContent=a.ver+" • "+a.sizeTxt+" • Android 8.0 ke atas";
   $("mDesc").textContent=a.desc;
@@ -389,12 +465,23 @@ function openModal(id){
   $("mWa").href="https://wa.me/?text="+encodeURIComponent("Download "+a.name+" ("+a.ver+", "+a.sizeTxt+") gratis di "+SITE);
   $("modalBg").classList.add("open");document.body.style.overflow="hidden";
 }
+function openPlayModal(pkg){
+  var a=PLAY.filter(function(x){return x.pkg===pkg})[0];if(!a)return;modalApp=a;
+  var tile=$("mTile");tile.style.display="flex";tile.style.background=a.g;tile.textContent=a.emo;
+  $("mImg").style.display="none";$("mTitle").textContent=a.name;
+  $("mMeta").textContent=a.dev+" • "+a.cat+" • Gratis"+(a.iap?" • ada pembelian dalam aplikasi":"");
+  $("mDesc").textContent=a.desc+" Aplikasi pihak ketiga — unduh resmi & aman langsung dari Google Play Store.";
+  $("mFeat").innerHTML="<li>Pengembang: "+esc(a.dev)+"</li><li>Kategori: "+esc(a.cat)+"</li><li>Unduh resmi dari Google Play Store</li>";
+  $("mDl").href=a.url;$("mDl").target="_blank";$("mDl").rel="noopener";$("mDl").textContent="▶ Lihat di Play Store";
+  $("mWa").href="https://wa.me/?text="+encodeURIComponent(a.name+" di Play Store: "+a.url);
+  $("modalBg").classList.add("open");document.body.style.overflow="hidden";
+}
 function closeModal(){$("modalBg").classList.remove("open");document.body.style.overflow=""}
 $("mClose").onclick=closeModal;
 $("modalBg").addEventListener("click",function(e){if(e.target===this)closeModal()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
 $("mCopy").onclick=function(){if(modalApp)copyText(modalApp.url,"🔗 Link download disalin")};
-$("mDl").addEventListener("click",function(){toast("⬇ Mengunduh "+(modalApp?modalApp.name:"")+"…")});
+$("mDl").addEventListener("click",function(){toast("▶ Membuka "+(modalApp?modalApp.name:"")+"…")});
 
 /* FAQ */
 var faqList=$("faqList");
@@ -473,7 +560,7 @@ toTop.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 /* Mulai */
 setTheme(load("ayp-theme")||"zamrud");
 setMode(load("ayp-mode")||"dark");
-renderApps();observeReveals();runCounters();typeTick();
+renderApps();renderPlay();observeReveals();runCounters();typeTick();
 setAnim(animOn);
 if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches&&load("ayp-anim")===null)setAnim(false);
 </script>
