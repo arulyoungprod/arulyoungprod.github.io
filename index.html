@@ -37,7 +37,7 @@ nav{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);-webkit-backdrop
 .icon-btn:hover{transform:translateY(-1px);border-color:var(--a2)}
 .hero{text-align:center;padding:56px 18px 44px;position:relative}
 .logo{width:92px;height:92px;margin:0 auto 16px;border-radius:28px;background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3));background-size:220% 220%;animation:gradShift 5s ease infinite,floaty 3.4s ease-in-out infinite;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:50px;font-weight:bold;color:var(--onacc);box-shadow:0 18px 44px rgba(0,0,0,.35)}
-@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-8px) scale(1.03)}}
 @keyframes gradShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .hero h1{font-size:clamp(32px,8vw,58px);line-height:1.12;letter-spacing:.3px}
 .grad-text{background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3),var(--a1));background-size:280% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 6s ease infinite}
@@ -105,7 +105,7 @@ select.sort{padding:11px 14px;border-radius:999px;border:1px solid var(--line);b
 .play-tile .emo{font-size:52px;animation:floaty 3s ease-in-out infinite;line-height:1.15}
 .play-tile .ini{font-size:30px;font-weight:900;letter-spacing:2px}
 .play-icon{width:112px;height:112px;border-radius:26px;object-fit:cover;box-shadow:0 14px 30px rgba(0,0,0,.38);animation:floaty 3.4s ease-in-out infinite;background:#fff}
-.card:hover .play-icon{transform:scale(1.06) rotate(-2deg)}
+.card:hover .play-icon{transform:translateY(-4px) scale(1.06)}
 .mtile .play-icon{width:148px;height:148px;border-radius:34px}
 .free-badge{position:absolute;top:12px;right:12px;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:4px 11px;background:#128c4b;color:#fff;z-index:2}
 .play-note{background:var(--surface);border:1px dashed var(--a2);border-radius:16px;padding:14px 18px;color:var(--muted);font-size:14px;margin-bottom:20px}
@@ -152,6 +152,41 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
 #toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);z-index:120;background:var(--surface2);color:var(--text);border:1px solid var(--a2);border-radius:999px;padding:12px 22px;font-weight:700;font-size:14px;box-shadow:var(--shadow);transition:.4s;max-width:92vw;text-align:center}
 #toast.show{transform:translate(-50%,0)}
 @media(max-width:560px){.nav-links{display:none}.stat{min-width:100px;padding:12px 14px}.hero{padding-top:42px}}
+
+@media(max-width:640px){
+  .hero{padding-top:26px}
+  .hero h1{font-size:30px}
+  .stats{gap:8px}
+  .stat{min-width:0;flex:1;padding:9px 6px}
+  .stat b{font-size:18px}
+  .stat span{font-size:10.5px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .card{border-radius:16px}
+  .card-in{border-radius:14px}
+  .card img{height:104px}
+  .card .body{padding:10px;gap:5px}
+  .card h3{font-size:14.5px;line-height:1.25}
+  .meta{font-size:11px}
+  .card p{font-size:12px;line-height:1.4}
+  .feat{display:none}
+  .tag{top:7px;left:7px;font-size:9px;padding:3px 8px}
+  .free-badge{top:7px;right:7px;font-size:9px;padding:3px 8px}
+  .play-tile{height:92px}
+  .play-icon{width:66px;height:66px;border-radius:17px}
+  .play-tile .emo{font-size:34px}
+  .play-tile .ini{font-size:19px}
+  .soon-card .imgwrap{height:92px;font-size:40px}
+  .card-btns{gap:6px;margin-top:6px}
+  .dl{font-size:12.5px;padding:10px 4px;border-radius:10px;min-height:40px;display:flex;align-items:center;justify-content:center}
+  .detail-btn{padding:0 10px;font-size:12px;border-radius:10px;min-height:40px}
+  .remind{font-size:12.5px;padding:10px 4px;border-radius:10px}
+  .chip{padding:7px 12px;font-size:12.5px}
+  .play-note{padding:10px 12px;font-size:12.5px;margin-bottom:12px}
+  section{padding:22px 0 6px}
+  .steps{grid-template-columns:1fr;gap:10px}
+  .step{padding:14px}
+  footer{padding:26px 12px 36px}
+}
 </style>
 </head>
 <body>
@@ -175,7 +210,7 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
   <div class="stats">
     <div class="stat"><b><span class="count" data-to="4">0</span></b><span>Aplikasi Siap Unduh</span></div>
     <div class="stat"><b><span class="count" data-to="100">0</span>%</b><span>Gratis</span></div>
-    <div class="stat"><b><span class="count" data-to="22">0</span></b><span>Total Katalog</span></div>
+    <div class="stat"><b><span class="count" data-to="65">0</span></b><span>Total Katalog</span></div>
     <div class="stat"><b>8.0+</b><span>Versi Android</span></div>
   </div>
   <div class="hero-cta">
@@ -323,7 +358,50 @@ var PLAY=[
 {name:"Canva",dev:"Canva",cat:"Desain",kind:"aplikasi",emo:"🎨",ini:"C",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"Desain poster, logo, dan konten media sosial dengan ribuan template siap pakai.",pkg:"com.canva.editor",icon:"assets/icons/canva.png"},
 {name:"Duolingo",dev:"Duolingo",cat:"Belajar",kind:"aplikasi",emo:"🦉",ini:"D",g:"linear-gradient(135deg,#58cc02,#16a34a)",iap:1,desc:"Belajar bahasa asing serasa main game — pelajaran singkat yang seru setiap hari.",pkg:"com.duolingo",icon:"assets/icons/duolingo.png"},
 {name:"TikTok",dev:"TikTok Pte. Ltd.",cat:"Video",kind:"aplikasi",emo:"🎵",ini:"TT",g:"linear-gradient(135deg,#111827,#ec4899)",iap:1,desc:"Video pendek tanpa henti: hiburan, tren, live, dan belanja dalam satu aplikasi.",pkg:"com.ss.android.ugc.trill",icon:"assets/icons/tiktok.png"},
-{name:"Telegram",dev:"Telegram FZ-LLC",cat:"Chat",kind:"aplikasi",emo:"✈️",ini:"TG",g:"linear-gradient(135deg,#229ed9,#0369a1)",iap:1,desc:"Chat cepat dan aman dengan grup besar, channel, bot, dan kirim file ukuran besar.",pkg:"org.telegram.messenger",icon:"assets/icons/telegram.png"}
+{name:"Telegram",dev:"Telegram FZ-LLC",cat:"Chat",kind:"aplikasi",emo:"✈️",ini:"TG",g:"linear-gradient(135deg,#229ed9,#0369a1)",iap:1,desc:"Chat cepat dan aman dengan grup besar, channel, bot, dan kirim file ukuran besar.",pkg:"org.telegram.messenger",icon:"assets/icons/telegram.png"},
+{name:"EA SPORTS FC Mobile",dev:"Electronic Arts",cat:"Olahraga",kind:"game",emo:"⚽",ini:"FC",g:"linear-gradient(135deg,#16a34a,#052e16)",iap:1,desc:"Game sepak bola resmi EA: bangun tim impian, mainkan liga, dan tanding real-time melawan pemain dunia.",pkg:"com.ea.gp.fifamobile",icon:"assets/icons/ea-fc-mobile.png"},
+{name:"Call of Duty: Mobile",dev:"Activision",cat:"FPS",kind:"game",emo:"🎯",ini:"CoD",g:"linear-gradient(135deg,#111827,#b45309)",iap:1,desc:"FPS legendaris di HP: multiplayer, battle royale, dan zombie dengan grafis kelas konsol.",pkg:"com.activision.callofduty.shooter",icon:"assets/icons/call-of-duty-mobile.png"},
+{name:"Among Us",dev:"Innersloth",cat:"Party",kind:"game",emo:"🚀",ini:"AU",g:"linear-gradient(135deg,#dc2626,#7f1d1d)",iap:1,desc:"Game deduksi sosial seru: selesaikan tugas di pesawat luar angkasa dan temukan impostornya!",pkg:"com.innersloth.spacemafia",icon:"assets/icons/among-us.png"},
+{name:"Subway Surfers",dev:"SYBO Games",cat:"Arcade",kind:"game",emo:"🛹",ini:"SS",g:"linear-gradient(135deg,#f59e0b,#dc2626)",iap:1,desc:"Lari tanpa henti di rel kereta: hindari rintangan, kumpulkan koin, dan kejar skor tertinggi.",pkg:"com.kiloo.subwaysurf",icon:"assets/icons/subway-surfers.png"},
+{name:"Plants vs. Zombies 2",dev:"Electronic Arts",cat:"Strategi",kind:"game",emo:"🌻",ini:"PvZ",g:"linear-gradient(135deg,#65a30d,#14532d)",iap:1,desc:"Pertahankan rumah dari zombie lucu dengan tanaman super di berbagai zaman dan dunia.",pkg:"com.ea.game.pvz2_row",icon:"assets/icons/plants-vs-zombies-2.png"},
+{name:"Clash of Clans",dev:"Supercell",cat:"Strategi",kind:"game",emo:"🏰",ini:"CoC",g:"linear-gradient(135deg,#b45309,#451a03)",iap:1,desc:"Bangun desa, latih pasukan, dan serang desa pemain lain bareng clan-mu.",pkg:"com.supercell.clashofclans",icon:"assets/icons/clash-of-clans.png"},
+{name:"Ludo King",dev:"Gametion",cat:"Papan",kind:"game",emo:"🎲",ini:"LK",g:"linear-gradient(135deg,#dc2626,#f59e0b)",iap:1,desc:"Ludo klasik untuk main bareng keluarga dan teman, online maupun offline.",pkg:"com.ludo.king",icon:"assets/icons/ludo-king.png"},
+{name:"8 Ball Pool",dev:"Miniclip",cat:"Biliar",kind:"game",emo:"🎱",ini:"8BP",g:"linear-gradient(135deg,#1d4ed8,#0ea5e9)",iap:1,desc:"Biliar online paling populer: adu skill, turnamen, dan kumpulkan koin kemenangan.",pkg:"com.miniclip.eightballpool",icon:"assets/icons/8-ball-pool.png"},
+{name:"My Talking Tom",dev:"Outfit7",cat:"Hewan Peliharaan",kind:"game",emo:"🐱",ini:"Tom",g:"linear-gradient(135deg,#84cc16,#16a34a)",iap:1,desc:"Rawat kucing virtual Tom: beri makan, ajak main, dan dengarkan dia menirukan suaramu.",pkg:"com.outfit7.mytalkingtomfree",icon:"assets/icons/my-talking-tom.png"},
+{name:"Pou",dev:"Zakeh",cat:"Hewan Peliharaan",kind:"game",emo:"👽",ini:"Pou",g:"linear-gradient(135deg,#a16207,#713f12)",iap:1,desc:"Hewan peliharaan alien legendaris: rawat, beri makan, dan mainkan mini-game seru.",pkg:"me.pou.app",icon:"assets/icons/pou.png"},
+{name:"Hill Climb Racing",dev:"Fingersoft",cat:"Balapan",kind:"game",emo:"🚙",ini:"HCR",g:"linear-gradient(135deg,#0ea5e9,#166534)",iap:1,desc:"Balapan menanjak bukit yang bikin nagih: jaga keseimbangan dan jangan kehabisan bensin!",pkg:"com.fingersoft.hillclimb",icon:"assets/icons/hill-climb-racing.png"},
+{name:"Asphalt Legends",dev:"Gameloft",cat:"Balapan",kind:"game",emo:"🏎️",ini:"AL",g:"linear-gradient(135deg,#f97316,#111827)",iap:1,desc:"Balapan mobil arcade super cepat dengan mobil mewah dan aksi drifting spektakuler.",pkg:"com.gameloft.android.ANMP.GloftA9HM",icon:"assets/icons/asphalt-legends.png"},
+{name:"Dragon City",dev:"Socialpoint",cat:"Simulasi",kind:"game",emo:"🐉",ini:"DC",g:"linear-gradient(135deg,#16a34a,#b45309)",iap:1,desc:"Kumpulkan, ternak, dan latih ratusan naga, lalu bertarung di arena.",pkg:"es.socialpoint.DragonCity",icon:"assets/icons/dragon-city.png"},
+{name:"Gardenscapes",dev:"Playrix",cat:"Puzzle",kind:"game",emo:"🌷",ini:"GS",g:"linear-gradient(135deg,#22c55e,#db2777)",iap:1,desc:"Selesaikan puzzle match-3 untuk memugar taman impian bersama Austin.",pkg:"com.playrix.gardenscapes",icon:"assets/icons/gardenscapes.png"},
+{name:"Fishdom",dev:"Playrix",cat:"Puzzle",kind:"game",emo:"🐠",ini:"FD",g:"linear-gradient(135deg,#0284c7,#22d3ee)",iap:1,desc:"Puzzle match-3 bawah laut: bangun akuarium cantik dan rawat ikan-ikan lucu.",pkg:"com.playrix.fishdomdd.gplay",icon:"assets/icons/fishdom.png"},
+{name:"Royal Match",dev:"Dream Games",cat:"Puzzle",kind:"game",emo:"👑",ini:"RM",g:"linear-gradient(135deg,#7c3aed,#f59e0b)",iap:1,desc:"Puzzle match-3 kerajaan tanpa iklan: bantu Raja Robert memugar kastelnya.",pkg:"com.dreamgames.royalmatch",icon:"assets/icons/royal-match.png"},
+{name:"Monopoly GO!",dev:"Scopely",cat:"Papan",kind:"game",emo:"🎩",ini:"MGO",g:"linear-gradient(135deg,#dc2626,#facc15)",iap:1,desc:"Monopoli versi cepat dan seru: lempar dadu, bangun kota, dan rampok bank temanmu.",pkg:"com.scopely.monopolygo",icon:"assets/icons/monopoly-go.png"},
+{name:"Pokémon GO",dev:"Niantic",cat:"AR",kind:"game",emo:"🔴",ini:"PGO",g:"linear-gradient(135deg,#dc2626,#1d4ed8)",iap:1,desc:"Tangkap Pokémon di dunia nyata dengan AR, jelajahi lingkunganmu dan bertarung di gym.",pkg:"com.nianticlabs.pokemongo",icon:"assets/icons/pokemon-go.png"},
+{name:"Shadow Fight",dev:"NEKKI",cat:"Fighting",kind:"game",emo:"🥷",ini:"SF",g:"linear-gradient(135deg,#14532d,#111827)",iap:1,desc:"Game bela diri siluet legendaris: kuasai jurus, senjata, dan kalahkan para boss.",pkg:"com.nekki.shadowfight",icon:"assets/icons/shadow-fight.png"},
+{name:"Worms Zone",dev:"Wild Spike",cat:"Arcade",kind:"game",emo:"🪱",ini:"WZ",g:"linear-gradient(135deg,#7c2d12,#dc2626)",iap:1,desc:"Jadi cacing raksasa: makan, membesar, dan jebak cacing lain di arena.",pkg:"com.wildspike.wormszone",icon:"assets/icons/worms-zone.png"},
+{name:"Agar.io",dev:"Miniclip",cat:"Arcade",kind:"game",emo:"🔵",ini:"Agar",g:"linear-gradient(135deg,#2563eb,#dc2626)",iap:1,desc:"Makan sel kecil, tumbuh jadi raksasa, dan hindari dimakan pemain lain.",pkg:"com.miniclip.agar.io",icon:"assets/icons/agar-io.png"},
+{name:"Instagram",dev:"Meta",cat:"Media Sosial",kind:"aplikasi",emo:"📸",ini:"IG",g:"linear-gradient(135deg,#db2777,#f59e0b)",iap:0,desc:"Foto, reels, story, dan DM — media sosial visual paling populer untuk berbagi momen.",pkg:"com.instagram.android",icon:"assets/icons/instagram.png"},
+{name:"Facebook",dev:"Meta",cat:"Media Sosial",kind:"aplikasi",emo:"👥",ini:"FB",g:"linear-gradient(135deg,#1877f2,#0a3d91)",iap:0,desc:"Terhubung dengan teman dan keluarga, grup, marketplace, dan video dalam satu aplikasi.",pkg:"com.facebook.katana",icon:"assets/icons/facebook.png"},
+{name:"Messenger",dev:"Meta",cat:"Chat",kind:"aplikasi",emo:"💬",ini:"Msg",g:"linear-gradient(135deg,#a855f7,#2563eb)",iap:0,desc:"Chat dan video call Facebook dengan stiker, room, dan efek seru.",pkg:"com.facebook.orca",icon:"assets/icons/messenger.png"},
+{name:"YouTube",dev:"Google",cat:"Video",kind:"aplikasi",emo:"▶️",ini:"YT",g:"linear-gradient(135deg,#dc2626,#7f1d1d)",iap:1,desc:"Tonton video, Shorts, dan live dari kreator seluruh dunia, termasuk Fakta Unik Arul Irwansyah.",pkg:"com.google.android.youtube",icon:"assets/icons/youtube.png"},
+{name:"Gmail",dev:"Google",cat:"Email",kind:"aplikasi",emo:"✉️",ini:"Gmail",g:"linear-gradient(135deg,#dc2626,#f59e0b)",iap:0,desc:"Email resmi Google yang cepat, aman, dan rapi dengan pencarian cerdas.",pkg:"com.google.android.gm",icon:"assets/icons/gmail.png"},
+{name:"Google Maps",dev:"Google",cat:"Peta & Navigasi",kind:"aplikasi",emo:"🗺️",ini:"Maps",g:"linear-gradient(135deg,#22c55e,#eab308)",iap:0,desc:"Peta dan navigasi akurat: rute tercepat, info macet, dan tempat menarik di sekitarmu.",pkg:"com.google.android.apps.maps",icon:"assets/icons/google-maps.png"},
+{name:"Shopee",dev:"Shopee",cat:"Belanja",kind:"aplikasi",emo:"🛍️",ini:"Shopee",g:"linear-gradient(135deg,#f97316,#dc2626)",iap:0,desc:"Belanja online lengkap dengan promo, gratis ongkir, dan Shopee Live setiap hari.",pkg:"com.shopee.id",icon:"assets/icons/shopee.png"},
+{name:"Tokopedia",dev:"Tokopedia",cat:"Belanja",kind:"aplikasi",emo:"🛒",ini:"Toped",g:"linear-gradient(135deg,#16a34a,#065f46)",iap:0,desc:"Marketplace Indonesia untuk belanja, bayar tagihan, top up, dan pesan tiket.",pkg:"com.tokopedia.tkpd",icon:"assets/icons/tokopedia.png"},
+{name:"Gojek",dev:"Gojek",cat:"Transportasi",kind:"aplikasi",emo:"🛵",ini:"Gojek",g:"linear-gradient(135deg,#16a34a,#052e16)",iap:0,desc:"Ojek online, pesan makanan, kirim barang, dan pembayaran dalam satu aplikasi.",pkg:"com.gojek.app",icon:"assets/icons/gojek.png"},
+{name:"Grab",dev:"Grab",cat:"Transportasi",kind:"aplikasi",emo:"🚗",ini:"Grab",g:"linear-gradient(135deg,#00b14f,#065f46)",iap:0,desc:"Transportasi, antar makanan, dan belanja kebutuhan harian dengan mudah.",pkg:"com.grabtaxi.passenger",icon:"assets/icons/grab.png"},
+{name:"DANA",dev:"DANA Indonesia",cat:"Dompet Digital",kind:"aplikasi",emo:"💳",ini:"DANA",g:"linear-gradient(135deg,#0ea5e9,#1d4ed8)",iap:0,desc:"Dompet digital untuk transfer, bayar QRIS, top up, dan bayar tagihan.",pkg:"id.dana",icon:"assets/icons/dana.png"},
+{name:"OVO",dev:"OVO",cat:"Dompet Digital",kind:"aplikasi",emo:"💜",ini:"OVO",g:"linear-gradient(135deg,#7c3aed,#4c1d95)",iap:0,desc:"Pembayaran digital, transfer, dan promo di banyak merchant Indonesia.",pkg:"ovo.id",icon:"assets/icons/ovo.png"},
+{name:"Netflix",dev:"Netflix, Inc.",cat:"Streaming",kind:"aplikasi",emo:"🎬",ini:"N",g:"linear-gradient(135deg,#111827,#dc2626)",iap:1,desc:"Film dan serial original kelas dunia, bisa diunduh untuk ditonton offline.",pkg:"com.netflix.mediaclient",icon:"assets/icons/netflix.png"},
+{name:"Vidio",dev:"Vidio",cat:"Streaming",kind:"aplikasi",emo:"📺",ini:"Vidio",g:"linear-gradient(135deg,#dc2626,#7f1d1d)",iap:1,desc:"Streaming TV, film, series, dan olahraga termasuk liga Indonesia dan dunia.",pkg:"com.vidio.android",icon:"assets/icons/vidio.png"},
+{name:"Zoom",dev:"Zoom Video Communications",cat:"Meeting",kind:"aplikasi",emo:"📹",ini:"Zoom",g:"linear-gradient(135deg,#2563eb,#0ea5e9)",iap:1,desc:"Rapat video dan kelas online yang jernih untuk kerja dan belajar jarak jauh.",pkg:"us.zoom.videomeetings",icon:"assets/icons/zoom.png"},
+{name:"Google Drive",dev:"Google",cat:"Penyimpanan",kind:"aplikasi",emo:"☁️",ini:"Drive",g:"linear-gradient(135deg,#eab308,#22c55e)",iap:1,desc:"Simpan, bagikan, dan akses file dari mana saja dengan aman.",pkg:"com.google.android.apps.docs",icon:"assets/icons/google-drive.png"},
+{name:"Pinterest",dev:"Pinterest",cat:"Inspirasi",kind:"aplikasi",emo:"📌",ini:"Pin",g:"linear-gradient(135deg,#dc2626,#991b1b)",iap:0,desc:"Cari ide resep, dekorasi, fashion, dan inspirasi visual lainnya.",pkg:"com.pinterest",icon:"assets/icons/pinterest.png"},
+{name:"X (Twitter)",dev:"X Corp.",cat:"Media Sosial",kind:"aplikasi",emo:"𝕏",ini:"X",g:"linear-gradient(135deg,#111827,#374151)",iap:1,desc:"Berita terkini dan percakapan publik dalam posting singkat real-time.",pkg:"com.twitter.android",icon:"assets/icons/x.png"},
+{name:"Snapchat",dev:"Snap Inc.",cat:"Media Sosial",kind:"aplikasi",emo:"👻",ini:"Snap",g:"linear-gradient(135deg,#eab308,#f59e0b)",iap:1,desc:"Kirim foto dan video sesaat dengan filter AR lucu bareng teman.",pkg:"com.snapchat.android",icon:"assets/icons/snapchat.png"},
+{name:"Adobe Lightroom",dev:"Adobe",cat:"Edit Foto",kind:"aplikasi",emo:"🖼️",ini:"Lr",g:"linear-gradient(135deg,#1e3a8a,#0ea5e9)",iap:1,desc:"Edit foto profesional: preset, warna, dan detail setara fotografer.",pkg:"com.adobe.lrmobile",icon:"assets/icons/lightroom.png"},
+{name:"KineMaster",dev:"KineMaster Corporation",cat:"Edit Video",kind:"aplikasi",emo:"🎞️",ini:"KM",g:"linear-gradient(135deg,#dc2626,#111827)",iap:1,desc:"Editor video lengkap di HP: layer, chroma key, dan efek profesional.",pkg:"com.nexstreaming.app.kinemasterfree",icon:"assets/icons/kinemaster.png"},
+{name:"Google Translate",dev:"Google",cat:"Terjemahan",kind:"aplikasi",emo:"🌐",ini:"Translate",g:"linear-gradient(135deg,#2563eb,#22c55e)",iap:0,desc:"Terjemahkan teks, suara, dan foto ke 100+ bahasa, bisa offline.",pkg:"com.google.android.apps.translate",icon:"assets/icons/google-translate.png"}
 ];
 PLAY.forEach(function(a,i){a.order=100-i;a.url="https://play.google.com/store/apps/details?id="+a.pkg;a.size=0});
 var SOON=[
@@ -407,7 +485,7 @@ function attachTilt(card){
     if(!animOn||e.pointerType==="touch")return;
     var r=card.getBoundingClientRect();
     var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-    card.style.transform="perspective(800px) rotateY("+(x*9)+"deg) rotateX("+(-y*9)+"deg) translateY(-4px)";});
+    card.style.transform="translateY(-5px) scale(1.015)";});
   card.addEventListener("pointerleave",function(){card.style.transform=""});
 }
 /* Katalog Play Store (pihak ketiga, link resmi) */
