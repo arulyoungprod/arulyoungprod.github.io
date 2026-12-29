@@ -101,9 +101,12 @@ select.sort{padding:11px 14px;border-radius:999px;border:1px solid var(--line);b
 .reveal{opacity:0;transform:translateY(34px)}
 .reveal.in{opacity:1;transform:translateY(0);transition:opacity .7s,transform .7s}
 .empty{display:none;text-align:center;color:var(--muted);padding:38px 16px;font-size:15px}
-.play-tile{height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.play-tile{position:relative;height:150px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .play-tile .emo{font-size:52px;animation:floaty 3s ease-in-out infinite;line-height:1.15}
 .play-tile .ini{font-size:30px;font-weight:900;letter-spacing:2px}
+.play-icon{width:112px;height:112px;border-radius:26px;object-fit:cover;box-shadow:0 14px 30px rgba(0,0,0,.38);animation:floaty 3.4s ease-in-out infinite;background:#fff}
+.card:hover .play-icon{transform:scale(1.06) rotate(-2deg)}
+.mtile .play-icon{width:148px;height:148px;border-radius:34px}
 .free-badge{position:absolute;top:12px;right:12px;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:4px 11px;background:#128c4b;color:#fff;z-index:2}
 .play-note{background:var(--surface);border:1px dashed var(--a2);border-radius:16px;padding:14px 18px;color:var(--muted);font-size:14px;margin-bottom:20px}
 .mtile{display:none;height:200px;align-items:center;justify-content:center;font-size:84px;color:#fff}
@@ -214,7 +217,7 @@ footer .yt:hover{transform:translateY(-2px) scale(1.04)}
 <section id="playstore">
   <h2>Game &amp; Aplikasi Populer <span class="grad-text">dari Play Store</span></h2>
   <p class="sub">Pilihan game dan aplikasi gratis terpopuler — tombolnya langsung menuju halaman resminya di Google Play.</p>
-  <div class="play-note">ℹ️ Aplikasi pihak ketiga — unduh resmi &amp; aman langsung dari Google Play Store. Nama aplikasi milik pengembang masing-masing.</div>
+  <div class="play-note">ℹ️ Aplikasi pihak ketiga — unduh resmi &amp; aman langsung dari Google Play Store. Nama dan ikon aplikasi milik pengembang masing-masing.</div>
   <div class="toolbar">
     <div class="chips" id="playChips">
       <button class="chip active" data-pfilter="semua">▶ Semua Play Store</button>
@@ -298,24 +301,24 @@ var APPS=[
  url:"https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Pepet-Cacing-By-Arul.apk"}
 ];
 var PLAY=[
-{name:"Mobile Legends: Bang Bang",dev:"Moonton",cat:"MOBA",kind:"game",emo:"⚔️",ini:"ML",g:"linear-gradient(135deg,#2563eb,#06b6d4)",iap:1,desc:"Game MOBA 5v5 paling populer di Indonesia — pilih hero, susun strategi, dan hancurkan turret lawan bareng tim.",pkg:"com.mobile.legends"},
-{name:"Free Fire",dev:"Garena",cat:"Battle Royale",kind:"game",emo:"🔥",ini:"FF",g:"linear-gradient(135deg,#f97316,#dc2626)",iap:1,desc:"Battle royale cepat 10 menit: terjun, cari senjata, dan jadi yang terakhir bertahan. Ringan di banyak HP.",pkg:"com.dts.freefireth"},
-{name:"PUBG Mobile",dev:"Level Infinite",cat:"Battle Royale",kind:"game",emo:"🪖",ini:"PUBG",g:"linear-gradient(135deg,#eab308,#854d0e)",iap:1,desc:"Battle royale realistis dengan grafis mantap, map luas, dan mode tim yang menegangkan.",pkg:"com.tencent.ig"},
-{name:"Roblox",dev:"Roblox Corporation",cat:"Sandbox",kind:"game",emo:"🧱",ini:"R",g:"linear-gradient(135deg,#ef4444,#7f1d1d)",iap:1,desc:"Jutaan dunia buatan pemain: main, berkumpul, dan berkreasi bareng teman dalam satu platform.",pkg:"com.roblox.client"},
-{name:"Genshin Impact",dev:"HoYoverse",cat:"RPG",kind:"game",emo:"🌌",ini:"GI",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"RPG dunia terbuka anime yang luas — jelajahi Teyvat, kumpulkan karakter, dan lawan boss seru.",pkg:"com.miHoYo.GenshinImpact"},
-{name:"eFootball",dev:"Konami",cat:"Olahraga",kind:"game",emo:"⚽",ini:"eF",g:"linear-gradient(135deg,#16a34a,#065f46)",iap:1,desc:"Game sepak bola resmi Konami — bangun tim impian dan tanding online melawan pemain dunia.",pkg:"jp.konami.pesam"},
-{name:"Stumble Guys",dev:"Scopely",cat:"Party",kind:"game",emo:"🏃",ini:"SG",g:"linear-gradient(135deg,#ec4899,#f59e0b)",iap:1,desc:"Balapan rintangan kocak bareng 32 pemain — dorong, lompat, dan jangan sampai jatuh!",pkg:"com.kitkagames.fallbuddies"},
-{name:"Honor of Kings",dev:"Level Infinite",cat:"MOBA",kind:"game",emo:"👑",ini:"HoK",g:"linear-gradient(135deg,#b45309,#facc15)",iap:1,desc:"MOBA 5v5 global dengan hero legendaris dan pertandingan cepat sekitar 15 menit.",pkg:"com.levelinfinite.sgameGlobal"},
-{name:"Block Blast",dev:"Hungry Studio",cat:"Puzzle",kind:"game",emo:"🧩",ini:"BB",g:"linear-gradient(135deg,#06b6d4,#3b82f6)",iap:1,desc:"Puzzle balok santai yang bikin nagih — susun balok, ledakkan baris, kejar skor tertinggi.",pkg:"com.block.juggle"},
-{name:"Candy Crush Saga",dev:"King",cat:"Puzzle",kind:"game",emo:"🍬",ini:"CC",g:"linear-gradient(135deg,#db2777,#a855f7)",iap:1,desc:"Puzzle permen legendaris dengan ribuan level manis untuk dimainkan kapan saja.",pkg:"com.king.candycrushsaga"},
-{name:"Zenless Zone Zero",dev:"HoYoverse",cat:"RPG",kind:"game",emo:"📺",ini:"ZZZ",g:"linear-gradient(135deg,#111827,#f97316)",iap:1,desc:"Action RPG urban fantasy dari HoYoverse — bertarung cepat sebagai Proxy di New Eridu.",pkg:"com.HoYoverse.Nap"},
-{name:"WhatsApp",dev:"Meta",cat:"Chat",kind:"aplikasi",emo:"💬",ini:"WA",g:"linear-gradient(135deg,#22c55e,#128c4b)",iap:0,desc:"Chat, telepon, dan video call gratis yang dipakai hampir semua orang di Indonesia.",pkg:"com.whatsapp"},
-{name:"CapCut",dev:"Bytedance",cat:"Edit Video",kind:"aplikasi",emo:"🎬",ini:"CC",g:"linear-gradient(135deg,#0f172a,#475569)",iap:1,desc:"Edit video mudah untuk TikTok & Shorts: template, efek, teks, dan musik lengkap.",pkg:"com.lemon.lvoverseas"},
-{name:"Spotify",dev:"Spotify AB",cat:"Musik",kind:"aplikasi",emo:"🎧",ini:"S",g:"linear-gradient(135deg,#1db954,#14532d)",iap:1,desc:"Dengarkan jutaan lagu dan podcast, buat playlist, dan temukan musik baru tiap hari.",pkg:"com.spotify.music"},
-{name:"Canva",dev:"Canva",cat:"Desain",kind:"aplikasi",emo:"🎨",ini:"C",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"Desain poster, logo, dan konten media sosial dengan ribuan template siap pakai.",pkg:"com.canva.editor"},
-{name:"Duolingo",dev:"Duolingo",cat:"Belajar",kind:"aplikasi",emo:"🦉",ini:"D",g:"linear-gradient(135deg,#58cc02,#16a34a)",iap:1,desc:"Belajar bahasa asing serasa main game — pelajaran singkat yang seru setiap hari.",pkg:"com.duolingo"},
-{name:"TikTok",dev:"TikTok Pte. Ltd.",cat:"Video",kind:"aplikasi",emo:"🎵",ini:"TT",g:"linear-gradient(135deg,#111827,#ec4899)",iap:1,desc:"Video pendek tanpa henti: hiburan, tren, live, dan belanja dalam satu aplikasi.",pkg:"com.ss.android.ugc.trill"},
-{name:"Telegram",dev:"Telegram FZ-LLC",cat:"Chat",kind:"aplikasi",emo:"✈️",ini:"TG",g:"linear-gradient(135deg,#229ed9,#0369a1)",iap:1,desc:"Chat cepat dan aman dengan grup besar, channel, bot, dan kirim file ukuran besar.",pkg:"org.telegram.messenger"}
+{name:"Mobile Legends: Bang Bang",dev:"Moonton",cat:"MOBA",kind:"game",emo:"⚔️",ini:"ML",g:"linear-gradient(135deg,#2563eb,#06b6d4)",iap:1,desc:"Game MOBA 5v5 paling populer di Indonesia — pilih hero, susun strategi, dan hancurkan turret lawan bareng tim.",pkg:"com.mobile.legends",icon:"assets/icons/mobile-legends.png"},
+{name:"Free Fire",dev:"Garena",cat:"Battle Royale",kind:"game",emo:"🔥",ini:"FF",g:"linear-gradient(135deg,#f97316,#dc2626)",iap:1,desc:"Battle royale cepat 10 menit: terjun, cari senjata, dan jadi yang terakhir bertahan. Ringan di banyak HP.",pkg:"com.dts.freefireth",icon:"assets/icons/free-fire.png"},
+{name:"PUBG Mobile",dev:"Level Infinite",cat:"Battle Royale",kind:"game",emo:"🪖",ini:"PUBG",g:"linear-gradient(135deg,#eab308,#854d0e)",iap:1,desc:"Battle royale realistis dengan grafis mantap, map luas, dan mode tim yang menegangkan.",pkg:"com.tencent.ig",icon:"assets/icons/pubg-mobile.png"},
+{name:"Roblox",dev:"Roblox Corporation",cat:"Sandbox",kind:"game",emo:"🧱",ini:"R",g:"linear-gradient(135deg,#ef4444,#7f1d1d)",iap:1,desc:"Jutaan dunia buatan pemain: main, berkumpul, dan berkreasi bareng teman dalam satu platform.",pkg:"com.roblox.client",icon:"assets/icons/roblox.png"},
+{name:"Genshin Impact",dev:"HoYoverse",cat:"RPG",kind:"game",emo:"🌌",ini:"GI",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"RPG dunia terbuka anime yang luas — jelajahi Teyvat, kumpulkan karakter, dan lawan boss seru.",pkg:"com.miHoYo.GenshinImpact",icon:"assets/icons/genshin-impact.png"},
+{name:"eFootball",dev:"Konami",cat:"Olahraga",kind:"game",emo:"⚽",ini:"eF",g:"linear-gradient(135deg,#16a34a,#065f46)",iap:1,desc:"Game sepak bola resmi Konami — bangun tim impian dan tanding online melawan pemain dunia.",pkg:"jp.konami.pesam",icon:"assets/icons/efootball.png"},
+{name:"Stumble Guys",dev:"Scopely",cat:"Party",kind:"game",emo:"🏃",ini:"SG",g:"linear-gradient(135deg,#ec4899,#f59e0b)",iap:1,desc:"Balapan rintangan kocak bareng 32 pemain — dorong, lompat, dan jangan sampai jatuh!",pkg:"com.kitkagames.fallbuddies",icon:"assets/icons/stumble-guys.png"},
+{name:"Honor of Kings",dev:"Level Infinite",cat:"MOBA",kind:"game",emo:"👑",ini:"HoK",g:"linear-gradient(135deg,#b45309,#facc15)",iap:1,desc:"MOBA 5v5 global dengan hero legendaris dan pertandingan cepat sekitar 15 menit.",pkg:"com.levelinfinite.sgameGlobal",icon:"assets/icons/honor-of-kings.png"},
+{name:"Block Blast",dev:"Hungry Studio",cat:"Puzzle",kind:"game",emo:"🧩",ini:"BB",g:"linear-gradient(135deg,#06b6d4,#3b82f6)",iap:1,desc:"Puzzle balok santai yang bikin nagih — susun balok, ledakkan baris, kejar skor tertinggi.",pkg:"com.block.juggle",icon:"assets/icons/block-blast.png"},
+{name:"Candy Crush Saga",dev:"King",cat:"Puzzle",kind:"game",emo:"🍬",ini:"CC",g:"linear-gradient(135deg,#db2777,#a855f7)",iap:1,desc:"Puzzle permen legendaris dengan ribuan level manis untuk dimainkan kapan saja.",pkg:"com.king.candycrushsaga",icon:"assets/icons/candy-crush-saga.png"},
+{name:"Zenless Zone Zero",dev:"HoYoverse",cat:"RPG",kind:"game",emo:"📺",ini:"ZZZ",g:"linear-gradient(135deg,#111827,#f97316)",iap:1,desc:"Action RPG urban fantasy dari HoYoverse — bertarung cepat sebagai Proxy di New Eridu.",pkg:"com.HoYoverse.Nap",icon:"assets/icons/zenless-zone-zero.png"},
+{name:"WhatsApp",dev:"Meta",cat:"Chat",kind:"aplikasi",emo:"💬",ini:"WA",g:"linear-gradient(135deg,#22c55e,#128c4b)",iap:0,desc:"Chat, telepon, dan video call gratis yang dipakai hampir semua orang di Indonesia.",pkg:"com.whatsapp",icon:"assets/icons/whatsapp.png"},
+{name:"CapCut",dev:"Bytedance",cat:"Edit Video",kind:"aplikasi",emo:"🎬",ini:"CC",g:"linear-gradient(135deg,#0f172a,#475569)",iap:1,desc:"Edit video mudah untuk TikTok & Shorts: template, efek, teks, dan musik lengkap.",pkg:"com.lemon.lvoverseas",icon:"assets/icons/capcut.png"},
+{name:"Spotify",dev:"Spotify AB",cat:"Musik",kind:"aplikasi",emo:"🎧",ini:"S",g:"linear-gradient(135deg,#1db954,#14532d)",iap:1,desc:"Dengarkan jutaan lagu dan podcast, buat playlist, dan temukan musik baru tiap hari.",pkg:"com.spotify.music",icon:"assets/icons/spotify.png"},
+{name:"Canva",dev:"Canva",cat:"Desain",kind:"aplikasi",emo:"🎨",ini:"C",g:"linear-gradient(135deg,#7c3aed,#06b6d4)",iap:1,desc:"Desain poster, logo, dan konten media sosial dengan ribuan template siap pakai.",pkg:"com.canva.editor",icon:"assets/icons/canva.png"},
+{name:"Duolingo",dev:"Duolingo",cat:"Belajar",kind:"aplikasi",emo:"🦉",ini:"D",g:"linear-gradient(135deg,#58cc02,#16a34a)",iap:1,desc:"Belajar bahasa asing serasa main game — pelajaran singkat yang seru setiap hari.",pkg:"com.duolingo",icon:"assets/icons/duolingo.png"},
+{name:"TikTok",dev:"TikTok Pte. Ltd.",cat:"Video",kind:"aplikasi",emo:"🎵",ini:"TT",g:"linear-gradient(135deg,#111827,#ec4899)",iap:1,desc:"Video pendek tanpa henti: hiburan, tren, live, dan belanja dalam satu aplikasi.",pkg:"com.ss.android.ugc.trill",icon:"assets/icons/tiktok.png"},
+{name:"Telegram",dev:"Telegram FZ-LLC",cat:"Chat",kind:"aplikasi",emo:"✈️",ini:"TG",g:"linear-gradient(135deg,#229ed9,#0369a1)",iap:1,desc:"Chat cepat dan aman dengan grup besar, channel, bot, dan kirim file ukuran besar.",pkg:"org.telegram.messenger",icon:"assets/icons/telegram.png"}
 ];
 PLAY.forEach(function(a,i){a.order=100-i;a.url="https://play.google.com/store/apps/details?id="+a.pkg;a.size=0});
 var SOON=[
@@ -407,7 +410,7 @@ var curPFilter="semua";
 function playCard(a){
   var el=document.createElement("article");el.className="card reveal";
   el.innerHTML='<div class="card-in"><div class="imgwrap"><span class="tag">'+esc(a.cat)+'</span><span class="free-badge">Gratis</span>'+
-   '<div class="play-tile" style="background:'+a.g+'"><span class="emo">'+a.emo+'</span><span class="ini">'+esc(a.ini)+'</span></div></div>'+
+   '<div class="play-tile" style="background:'+a.g+'"><img class="play-icon" src="'+a.icon+'" alt="Ikon '+esc(a.name)+'" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;emo&quot;>'+a.emo+'</span><span class=&quot;ini&quot;>'+esc(a.ini)+'</span>\'"></div></div>'+
    '<div class="body"><h3>'+esc(a.name)+'</h3><div class="meta">'+esc(a.dev)+' • '+esc(a.cat)+(a.iap?' • ada pembelian dalam aplikasi':'')+'</div><p>'+esc(a.desc)+'</p>'+
    '<div class="card-btns"><a class="dl" href="'+a.url+'" target="_blank" rel="noopener">▶ Lihat di Play Store</a><button class="detail-btn" data-pdetail="'+esc(a.pkg)+'">Detail</button></div></div></div>';
   return el;
@@ -467,7 +470,7 @@ function openModal(id){
 }
 function openPlayModal(pkg){
   var a=PLAY.filter(function(x){return x.pkg===pkg})[0];if(!a)return;modalApp=a;
-  var tile=$("mTile");tile.style.display="flex";tile.style.background=a.g;tile.textContent=a.emo;
+  var tile=$("mTile");tile.style.display="flex";tile.style.background=a.g;tile.innerHTML='<img class="play-icon" src="'+a.icon+'" alt="Ikon '+esc(a.name)+'" onerror="this.outerHTML=\''+a.emo+'\'">';
   $("mImg").style.display="none";$("mTitle").textContent=a.name;
   $("mMeta").textContent=a.dev+" • "+a.cat+" • Gratis"+(a.iap?" • ada pembelian dalam aplikasi":"");
   $("mDesc").textContent=a.desc+" Aplikasi pihak ketiga — unduh resmi & aman langsung dari Google Play Store.";
