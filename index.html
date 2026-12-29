@@ -1,140 +1,481 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="zamrud" data-mode="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arul Young Prod — Download Aplikasi Android</title>
-<meta name="description" content="Download aplikasi dan game Android karya Arul Irwansyah: Al Qur'an Arool, Who Is The Best?, dan Pepet Cacing By Arul.">
+<meta name="description" content="Download aplikasi dan game Android karya Arul Irwansyah: Al Qur'an Arool, Who Is The Best?, dan Pepet Cacing By Arul. Gratis, ringan, Android 8.0 ke atas.">
 <meta name="theme-color" content="#06231c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2306231c'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23e8c15a' font-family='Georgia' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2310b981'/%3E%3Cstop offset='1' stop-color='%23e8c15a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='46' fill='url(%23g)'/%3E%3Ctext x='50' y='67' font-size='52' text-anchor='middle' fill='%2306231c' font-family='Georgia' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--bg:#04150f;--surface:rgba(10,46,35,.78);--surface2:rgba(8,37,27,.85);--text:#eef6f1;--muted:#a9c8b8;--line:rgba(255,255,255,.14);--a1:#10b981;--a2:#e8c15a;--a3:#22d3ee;--onacc:#06231c;--shadow:0 14px 34px rgba(0,0,0,.4)}
+html[data-theme="neon"]{--bg:#12041f;--surface:rgba(43,16,85,.72);--surface2:rgba(30,10,60,.85);--muted:#c4b5fd;--a1:#a855f7;--a2:#ec4899;--a3:#22d3ee;--onacc:#fff}
+html[data-theme="sunset"]{--bg:#1f0a12;--surface:rgba(80,25,35,.72);--surface2:rgba(60,18,28,.85);--muted:#fecdd3;--a1:#f97316;--a2:#ef4444;--a3:#facc15;--onacc:#fff}
+html[data-theme="samudra"]{--bg:#02131f;--surface:rgba(8,47,73,.75);--surface2:rgba(6,35,56,.88);--muted:#a5d8f5;--a1:#0ea5e9;--a2:#22d3ee;--a3:#34d399;--onacc:#04222e}
+html[data-theme="permen"]{--bg:#1d0a24;--surface:rgba(88,28,110,.7);--surface2:rgba(64,20,84,.85);--muted:#fbcfe8;--a1:#ec4899;--a2:#a78bfa;--a3:#fbbf24;--onacc:#fff}
+html[data-theme="hitam"]{--bg:#0a0a0a;--surface:rgba(28,25,18,.85);--surface2:rgba(20,18,13,.92);--muted:#d6c9a3;--a1:#e8c15a;--a2:#f59e0b;--a3:#fde68a;--onacc:#241a00}
+html[data-mode="light"]{--bg:#f4f7f5;--surface:rgba(255,255,255,.88);--surface2:rgba(255,255,255,.95);--text:#14201a;--muted:#4b6357;--line:rgba(0,0,0,.12);--shadow:0 14px 30px rgba(20,40,30,.16)}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#04150f;color:#eef6f1;line-height:1.55;overflow-x:hidden}
-a{color:#e8c15a}
-.hero{background:radial-gradient(900px 420px at 50% -120px,#14614c 0%,#0a3d2f 45%,#06231c 100%);text-align:center;padding:52px 18px 40px;border-bottom:3px solid #e8c15a}
-.logo{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;border:3px solid #e8c15a;background:#06231c;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:44px;font-weight:bold;color:#e8c15a;box-shadow:0 0 34px rgba(232,193,90,.35)}
-.hero h1{font-size:clamp(30px,7vw,52px);letter-spacing:.5px}
-.hero h1 span{color:#e8c15a}
-.hero p{color:#cfe6da;max-width:620px;margin:10px auto 0;font-size:clamp(15px,3.6vw,18px)}
-.badge{display:inline-block;margin-top:16px;background:rgba(232,193,90,.14);border:1px solid #e8c15a;color:#f4d98a;border-radius:999px;padding:6px 16px;font-size:13px;font-weight:600}
-main{max-width:1080px;margin:0 auto;padding:34px 16px 10px}
-h2{font-size:clamp(22px,5vw,30px);margin:8px 0 6px}
-h2 span{color:#e8c15a}
-.sub{color:#a9c8b8;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.card{background:#0a2e23;border:1px solid #1d5c47;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.35)}
-.card img{width:100%;height:210px;object-fit:cover;object-position:top center;display:block;background:#06231c}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;overflow-x:hidden;transition:background .5s,color .5s}
+::selection{background:var(--a2);color:var(--onacc)}
+#aurora{position:fixed;inset:-20%;z-index:-3;background:radial-gradient(42% 38% at 18% 22%,var(--a1) 0%,transparent 62%),radial-gradient(40% 36% at 84% 14%,var(--a2) 0%,transparent 62%),radial-gradient(46% 42% at 72% 86%,var(--a3) 0%,transparent 64%),radial-gradient(38% 34% at 12% 88%,var(--a2) 0%,transparent 60%);opacity:.34;filter:blur(46px);animation:auroraMove 16s ease-in-out infinite alternate;will-change:transform}
+html[data-mode="light"] #aurora{opacity:.3}
+@keyframes auroraMove{from{transform:translate(-2%,-1%) scale(1) rotate(0deg)}to{transform:translate(2%,2%) scale(1.12) rotate(4deg)}}
+#particles{position:fixed;inset:0;z-index:-2;pointer-events:none}
+body.no-anim *,body.no-anim *:before,body.no-anim *:after{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:var(--surface2);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1120px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:16px;color:var(--text);text-decoration:none;margin-right:auto}
+.brand .dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;color:var(--onacc);font-size:18px;animation:spinSlow 9s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:13.5px;font-weight:600;padding:7px 10px;border-radius:999px;transition:.25s}
+.nav-links a:hover{color:var(--text);background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--onacc)}
+.icon-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;cursor:pointer;transition:.25s;font-family:inherit}
+.icon-btn:hover{transform:translateY(-1px);border-color:var(--a2)}
+.hero{text-align:center;padding:56px 18px 44px;position:relative}
+.logo{width:92px;height:92px;margin:0 auto 16px;border-radius:28px;background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3));background-size:220% 220%;animation:gradShift 5s ease infinite,floaty 3.4s ease-in-out infinite;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:50px;font-weight:bold;color:var(--onacc);box-shadow:0 18px 44px rgba(0,0,0,.35)}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes gradShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero h1{font-size:clamp(32px,8vw,58px);line-height:1.12;letter-spacing:.3px}
+.grad-text{background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3),var(--a1));background-size:280% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 6s ease infinite}
+.tagline{font-size:clamp(15px,4vw,19px);color:var(--muted);max-width:640px;margin:14px auto 0;min-height:30px}
+.tagline .cursor{display:inline-block;width:2px;height:1em;background:var(--a2);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.badge{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;animation:pop .6s both}
+.badge:nth-child(2){animation-delay:.12s}.badge:nth-child(3){animation-delay:.24s}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 22px;min-width:118px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:28px;line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+.hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;font-family:inherit;font-weight:800;font-size:15px;text-decoration:none;border-radius:999px;padding:13px 24px;transition:.25s;color:var(--text)}
+.btn-primary{background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--onacc);box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.btn-primary:hover{transform:translateY(-2px) scale(1.03)}
+.btn-ghost{background:var(--surface);border:1px solid var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--a2)}
+main{max-width:1120px;margin:0 auto;padding:10px 16px 20px}
+section{padding:34px 0 6px;scroll-margin-top:74px}
+h2{font-size:clamp(24px,5.4vw,34px);line-height:1.2}
+.sub{color:var(--muted);margin:6px 0 20px;max-width:680px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+.themes{display:flex;gap:10px;flex-wrap:wrap}
+.theme-opt{border:2px solid transparent;background:var(--surface2);color:var(--text);border-radius:16px;padding:10px 12px;cursor:pointer;font-family:inherit;font-weight:700;font-size:13px;display:flex;align-items:center;gap:8px;transition:.25s}
+.theme-opt:hover{transform:translateY(-2px)}
+.theme-opt.active{border-color:var(--a2);box-shadow:0 0 0 3px rgba(255,255,255,.08),0 8px 20px rgba(0,0,0,.3)}
+.sw{width:26px;height:26px;border-radius:50%;flex:none;border:2px solid rgba(255,255,255,.35)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 16px;font-weight:700;font-size:13.5px;cursor:pointer;font-family:inherit;transition:.25s}
+.chip:hover{transform:translateY(-1px);color:var(--text)}
+.chip.active{background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--onacc);border-color:transparent}
+.search{flex:1;min-width:170px;position:relative}
+.search input{width:100%;padding:11px 16px 11px 40px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:14.5px;font-family:inherit;outline:none;transition:.25s}
+.search input:focus{border-color:var(--a2);box-shadow:0 0 0 3px rgba(255,255,255,.07)}
+.search:before{content:"🔍";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:14px}
+select.sort{padding:11px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-weight:700;font-size:13.5px;font-family:inherit;cursor:pointer;outline:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(282px,1fr));gap:22px}
+.card{position:relative;border-radius:22px;padding:2px;background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3),var(--a1));background-size:300% 300%;animation:gradShift 7s ease infinite;box-shadow:var(--shadow);transition:transform .35s;transform-style:preserve-3d;will-change:transform}
+.card-in{background:var(--surface2);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;height:100%}
+.card img{width:100%;height:212px;object-fit:cover;object-position:top center;display:block;transition:transform .5s}
+.card:hover img{transform:scale(1.06)}
+.imgwrap{overflow:hidden;position:relative}
+.tag{position:absolute;top:12px;left:12px;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:4px 11px;background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--onacc);z-index:2}
 .card .body{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1}
-.tag{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:3px 10px}
-.tag.islami{background:#0f5132;color:#8fe3b6}
-.tag.game{background:#5b2a86;color:#dcc2ff}
-.tag.ular{background:#7a4a00;color:#ffd98a}
 .card h3{font-size:21px;line-height:1.3}
-.meta{color:#e8c15a;font-size:13px;font-weight:600}
-.card p{color:#cfe6da;font-size:14.5px;flex:1}
-.feat{list-style:none;font-size:13.5px;color:#a9c8b8}
+.meta{color:var(--a2);font-size:13px;font-weight:700}
+.card p{color:var(--muted);font-size:14.5px;flex:1}
+.feat{list-style:none;font-size:13.5px;color:var(--muted)}
 .feat li{padding:2px 0 2px 20px;position:relative}
-.feat li:before{content:"✓";position:absolute;left:0;color:#e8c15a;font-weight:bold}
-.dl{display:block;text-align:center;background:linear-gradient(180deg,#f4d98a,#e8c15a);color:#3a2a00;font-weight:800;font-size:16px;text-decoration:none;border-radius:12px;padding:14px 10px;margin-top:8px}
-.dl:active{transform:scale(.98)}
-.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:8px}
-.soon .item{background:#08251b;border:1px dashed #2a6b52;border-radius:14px;padding:16px}
-.soon h3{font-size:16px;margin-bottom:4px}
-.soon p{color:#a9c8b8;font-size:13.5px}
-.soon .lbl{color:#e8c15a;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:6px 0 30px}
-.step{background:#0a2e23;border:1px solid #1d5c47;border-radius:14px;padding:18px}
-.step .no{width:34px;height:34px;border-radius:50%;background:#e8c15a;color:#3a2a00;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step p{color:#cfe6da;font-size:14px}
-footer{text-align:center;padding:30px 16px 42px;color:#a9c8b8;border-top:1px solid #1d5c47;margin-top:16px;font-size:14px}
-footer .yt{display:inline-block;margin:10px 0 14px;background:#c00;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 20px}
+.feat li:before{content:"✓";position:absolute;left:0;color:var(--a1);font-weight:bold}
+.card-btns{display:flex;gap:8px;margin-top:10px}
+.dl{flex:1;text-align:center;background:linear-gradient(90deg,var(--a1),var(--a2));background-size:200% 100%;color:var(--onacc);font-weight:800;font-size:15.5px;text-decoration:none;border-radius:13px;padding:13px 8px;transition:.3s;animation:gradShift 5s ease infinite}
+.dl:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.32)}
+.dl:active{transform:scale(.97)}
+.detail-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:13px;padding:0 16px;font-weight:800;font-family:inherit;cursor:pointer;transition:.25s}
+.detail-btn:hover{border-color:var(--a2);transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(34px)}
+.reveal.in{opacity:1;transform:translateY(0);transition:opacity .7s,transform .7s}
+.empty{display:none;text-align:center;color:var(--muted);padding:38px 16px;font-size:15px}
+.soon-card .imgwrap{height:150px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,var(--a1),var(--a2),var(--a3));background-size:260% 260%;animation:gradShift 6s ease infinite}
+.soon-card .imgwrap span{animation:floaty 3s ease-in-out infinite;display:block}
+.remind{flex:1;text-align:center;background:#128c4b;color:#fff;font-weight:800;font-size:14.5px;text-decoration:none;border-radius:13px;padding:12px 8px;transition:.25s}
+.remind:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.3)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;position:relative;overflow:hidden}
+.step:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3))}
+.step .no{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--onacc);font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;animation:floaty 3.2s ease-in-out infinite}
+.step p{color:var(--muted);font-size:14.5px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;color:var(--text);font-family:inherit;font-weight:800;font-size:15.5px;padding:16px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq-q .arr{transition:.35s;color:var(--a2);flex:none}
+.faq-item.open .arr{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq-a p{padding:0 18px 16px;color:var(--muted);font-size:14.5px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:11px 20px;color:#fff;transition:.25s;border:none;cursor:pointer;font-family:inherit}
+.share-btn:hover{transform:translateY(-2px) scale(1.03)}
+.wa{background:#128c4b}.tg{background:#229ed9}.cp{background:linear-gradient(90deg,var(--a1),var(--a2));color:var(--onacc)}
+footer{text-align:center;padding:38px 16px 48px;color:var(--muted);border-top:1px solid var(--line);margin-top:34px;font-size:14px}
+footer .yt{display:inline-block;margin:6px 0 16px;background:linear-gradient(90deg,#e62117,#ff4e45);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:11px 24px;transition:.25s}
+footer .yt:hover{transform:translateY(-2px) scale(1.04)}
+#toTop{position:fixed;right:16px;bottom:18px;z-index:70;width:50px;height:50px;border-radius:50%;border:none;cursor:pointer;font-size:20px;background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--onacc);box-shadow:0 12px 28px rgba(0,0,0,.38);opacity:0;pointer-events:none;transform:translateY(16px);transition:.35s}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{transform:translateY(-3px)}
+.modal-bg{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.66);backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;padding:0}
+.modal-bg.open{display:flex}
+.modal{background:var(--surface2);color:var(--text);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:26px 26px 0 0;animation:slideUp .4s cubic-bezier(.2,.9,.3,1.2)}
+@media(min-width:640px){.modal-bg{align-items:center;padding:20px}.modal{border-radius:26px}}
+@keyframes slideUp{from{transform:translateY(70px);opacity:0}to{transform:none;opacity:1}}
+.modal img{width:100%;height:240px;object-fit:cover;object-position:top center;display:block}
+.modal .mbody{padding:20px 22px 26px;display:flex;flex-direction:column;gap:10px}
+.modal h3{font-size:24px}
+.modal .desc{color:var(--muted);font-size:15px}
+.mclose{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:17px;cursor:pointer;z-index:3}
+.mwrap{position:relative}
+.mbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.mbtns .dl{flex:1;min-width:160px}
+.mbtns .share-btn{padding:12px 16px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);z-index:120;background:var(--surface2);color:var(--text);border:1px solid var(--a2);border-radius:999px;padding:12px 22px;font-weight:700;font-size:14px;box-shadow:var(--shadow);transition:.4s;max-width:92vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+@media(max-width:560px){.nav-links{display:none}.stat{min-width:100px;padding:12px 14px}.hero{padding-top:42px}}
 </style>
 </head>
 <body>
-<header class="hero">
+<div id="aurora"></div>
+<canvas id="particles"></canvas>
+
+<nav><div class="nav-in">
+  <a class="brand" href="#atas"><span class="dot">A</span>Arul Young Prod</a>
+  <div class="nav-links">
+    <a href="#aplikasi">Aplikasi</a><a href="#segera">Segera Hadir</a><a href="#instal">Cara Instal</a><a href="#faq">FAQ</a><a href="#bagikan">Bagikan</a>
+  </div>
+  <button class="icon-btn" id="modeBtn" title="Mode terang/gelap">🌙 Gelap</button>
+  <button class="icon-btn" id="animBtn" title="Animasi nyala/mati">✨ Animasi</button>
+</div></nav>
+
+<header class="hero" id="atas">
   <div class="logo">A</div>
-  <h1>Arul <span>Young Prod</span></h1>
-  <p>Aplikasi &amp; game Android karya <strong>Arul Irwansyah</strong> — gratis diunduh, ringan di HP, dan dibuat dengan sepenuh hati.</p>
-  <span class="badge">📱 Android 8.0 ke atas</span>
+  <h1>Arul <span class="grad-text">Young Prod</span></h1>
+  <p class="tagline"><span id="typed"></span><span class="cursor"></span></p>
+  <div class="badges"><span class="badge">📱 Android 8.0 ke atas</span><span class="badge">🎁 100% Gratis</span><span class="badge">⚡ Ringan di HP</span></div>
+  <div class="stats">
+    <div class="stat"><b><span class="count" data-to="3">0</span></b><span>Aplikasi Siap Unduh</span></div>
+    <div class="stat"><b><span class="count" data-to="100">0</span>%</b><span>Gratis</span></div>
+    <div class="stat"><b>8.0+</b><span>Versi Android</span></div>
+  </div>
+  <div class="hero-cta">
+    <a class="btn btn-primary" href="#aplikasi">⬇ Lihat Aplikasi</a>
+    <a class="btn btn-ghost" href="#tema">🎨 Ganti Tema Warna</a>
+  </div>
 </header>
 
 <main>
-  <h2>Download <span>Aplikasi</span></h2>
-  <p class="sub">Pilih aplikasi, tekan tombol Download APK, lalu pasang di HP kamu.</p>
+<section id="tema">
+  <h2>Pilih <span class="grad-text">Tema Warna</span></h2>
+  <p class="sub">Enam tema warna + mode terang/gelap. Pilihanmu tersimpan otomatis di HP ini.</p>
+  <div class="panel"><div class="themes" id="themeRow"></div></div>
+</section>
 
-  <div class="grid">
-    <article class="card">
-      <img src="assets/al-quran-arool.jpg" alt="Preview aplikasi Al Qur'an Arool" loading="lazy">
-      <div class="body">
-        <span class="tag islami">Islami</span>
-        <h3>Al Qur'an Arool</h3>
-        <div class="meta">Versi Final 1.9 • 32,9 MB</div>
-        <p>Al-Qur'an lengkap 114 surah dengan tajwid berwarna, terjemahan, dan teks Latin.</p>
-        <ul class="feat">
-          <li>Murottal 9 qari + fitur Ikuti Ayat</li>
-          <li>Pengingat adzan 19 suara muadzin</li>
-          <li>Jadwal sholat, kiblat, zikir &amp; doa</li>
-          <li>Profil, XP, dan 7 tema aplikasi</li>
-        </ul>
-        <a class="dl" href="https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Al-Quran-Arool.apk">⬇ Download APK</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <img src="assets/who-is-the-best.jpg" alt="Preview game Who Is The Best?" loading="lazy">
-      <div class="body">
-        <span class="tag game">Game Online</span>
-        <h3>Who Is The Best?</h3>
-        <div class="meta">v1.0 • 73,1 MB</div>
-        <p>Game balapan rintangan online seru — 8 pemain, 3 ronde eliminasi, siapa yang jadi yang terbaik?</p>
-        <ul class="feat">
-          <li>Main online: room cepat &amp; kode room</li>
-          <li>6 arena bertema + skin keren</li>
-          <li>Event kalender &amp; battle pass</li>
-          <li>Musik original kualitas HD</li>
-        </ul>
-        <a class="dl" href="https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Who-Is-The-Best.apk">⬇ Download APK</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <img src="assets/pepet-cacing.jpg" alt="Preview game Pepet Cacing By Arul" loading="lazy">
-      <div class="body">
-        <span class="tag ular">Game Santai</span>
-        <h3>Pepet Cacing By Arul</h3>
-        <div class="meta">v1.1 • 14,9 MB</div>
-        <p>Game cacing IO di arena besar — makan, membesar, dan pepet cacing lawan sampai tumbang!</p>
-        <ul class="feat">
-          <li>Lawan bot + mabar Bluetooth 2 pemain</li>
-          <li>8 skin &amp; 4 latar arena</li>
-          <li>Ringan, lancar di HP kentang</li>
-        </ul>
-        <a class="dl" href="https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Pepet-Cacing-By-Arul.apk">⬇ Download APK</a>
-      </div>
-    </article>
+<section id="aplikasi">
+  <h2>Download <span class="grad-text">Aplikasi</span></h2>
+  <p class="sub">Cari, saring, dan urutkan sesukamu — lalu tekan tombol Download APK.</p>
+  <div class="toolbar">
+    <div class="chips" id="chips">
+      <button class="chip active" data-filter="semua">Semua</button>
+      <button class="chip" data-filter="islami">🕌 Islami</button>
+      <button class="chip" data-filter="game">🎮 Game</button>
+      <button class="chip" data-filter="segera">🚀 Segera Hadir</button>
+    </div>
+    <div class="search"><input id="searchBox" type="search" placeholder="Cari aplikasi…" aria-label="Cari aplikasi"></div>
+    <select class="sort" id="sortSel" aria-label="Urutkan">
+      <option value="terbaru">Urut: Terbaru</option>
+      <option value="nama">Urut: Nama A–Z</option>
+      <option value="kecil">Urut: Terkecil</option>
+      <option value="besar">Urut: Terbesar</option>
+    </select>
   </div>
+  <div class="grid" id="appGrid"></div>
+  <div class="empty" id="emptyMsg">😅 Tidak ada aplikasi yang cocok. Coba kata kunci lain ya.</div>
+</section>
 
-  <h2 style="margin-top:38px">Segera <span>Hadir</span></h2>
-  <p class="sub">Sedang disiapkan, pantau terus halaman ini.</p>
-  <div class="soon">
-    <div class="item"><span class="lbl">Segera hadir</span><h3>PetKoPeng 999</h3><p>Game hiburan koin virtual dengan 6 permainan seru.</p></div>
-    <div class="item"><span class="lbl">Segera hadir</span><h3>Aplikasi Visualizer Musik</h3><p>Visualizer musik keren untuk lagu favoritmu.</p></div>
-    <div class="item"><span class="lbl">Segera hadir</span><h3>Arul Online</h3><p>Aplikasi online ringan: cuaca, fakta unik, dan tautan resmi.</p></div>
-  </div>
+<section id="segera">
+  <h2>Segera <span class="grad-text">Hadir</span></h2>
+  <p class="sub">Tiga aplikasi berikutnya sedang disiapkan. Tekan “Ingatkan Saya” untuk membagikannya ke WhatsApp.</p>
+  <div class="grid" id="soonGrid"></div>
+</section>
 
-  <h2 style="margin-top:38px">Cara <span>Instal</span></h2>
+<section id="instal">
+  <h2>Cara <span class="grad-text">Instal</span></h2>
   <p class="sub">Tiga langkah mudah, untuk Android 8.0 ke atas.</p>
   <div class="steps">
-    <div class="step"><div class="no">1</div><p><strong>Download APK</strong> dari tombol di atas, tunggu sampai selesai.</p></div>
-    <div class="step"><div class="no">2</div><p><strong>Buka file APK</strong> hasil unduhan. Jika muncul peringatan, izinkan <em>instal dari sumber tidak dikenal</em> untuk browser kamu.</p></div>
-    <div class="step"><div class="no">3</div><p>Tekan <strong>Instal</strong>, tunggu sebentar, lalu buka aplikasinya. Selamat memakai!</p></div>
+    <div class="step reveal"><div class="no">1</div><p><strong>Download APK</strong> dari tombol di kartu aplikasi, tunggu sampai selesai.</p></div>
+    <div class="step reveal"><div class="no">2</div><p><strong>Buka file APK</strong> hasil unduhan. Jika muncul peringatan, izinkan <em>instal dari sumber tidak dikenal</em> untuk browser kamu.</p></div>
+    <div class="step reveal"><div class="no">3</div><p>Tekan <strong>Instal</strong>, tunggu sebentar, lalu buka aplikasinya. Selamat memakai! 🎉</p></div>
   </div>
+</section>
+
+<section id="faq">
+  <h2>Tanya <span class="grad-text">Jawab</span></h2>
+  <p class="sub">Pertanyaan yang paling sering ditanyakan.</p>
+  <div id="faqList"></div>
+</section>
+
+<section id="bagikan">
+  <h2>Bagikan <span class="grad-text">Website Ini</span></h2>
+  <p class="sub">Bantu teman dan keluarga menemukan aplikasi gratis ini.</p>
+  <div class="panel"><div class="share-row">
+    <a class="share-btn wa" id="shareWa" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="share-btn tg" id="shareTg" target="_blank" rel="noopener">✈️ Telegram</a>
+    <button class="share-btn cp" id="copySite">🔗 Salin Link Website</button>
+  </div></div>
+</section>
 </main>
 
 <footer>
   <a class="yt" href="https://www.youtube.com/@ArulLeSaint" target="_blank" rel="noopener">▶ YouTube Arul Irwansyah</a>
   <p>© Arul Young Prod • Arul Irwansyah</p>
+  <p style="margin-top:6px;font-size:12.5px">Dibuat dengan sepenuh hati untuk pengguna Android Indonesia 🇮🇩</p>
 </footer>
+
+<button id="toTop" title="Kembali ke atas" aria-label="Kembali ke atas">⬆</button>
+<div class="modal-bg" id="modalBg"><div class="modal" role="dialog" aria-modal="true">
+  <div class="mwrap"><img id="mImg" alt=""><button class="mclose" id="mClose" aria-label="Tutup">✕</button></div>
+  <div class="mbody">
+    <h3 id="mTitle"></h3><div class="meta" id="mMeta"></div>
+    <p class="desc" id="mDesc"></p><ul class="feat" id="mFeat"></ul>
+    <div class="mbtns">
+      <a class="dl" id="mDl">⬇ Download APK</a>
+      <a class="share-btn wa" id="mWa" target="_blank" rel="noopener">💬 Bagikan</a>
+      <button class="share-btn cp" id="mCopy">🔗 Salin Link</button>
+    </div>
+  </div>
+</div></div>
+<div id="toast"></div>
+
+<script>
+"use strict";
+var SITE="https://arulyoungprod.github.io/";
+var APPS=[
+{id:"arool",cat:"islami",tag:"🕌 Islami",name:"Al Qur'an Arool",ver:"Versi Final 1.9",size:32.9,sizeTxt:"32,9 MB",order:3,img:"assets/al-quran-arool.jpg",alt:"Preview aplikasi Al Qur'an Arool",
+ desc:"Al-Qur'an lengkap 114 surah dengan tajwid berwarna, terjemahan Indonesia, dan teks Latin kecil. Dilengkapi murottal, pengingat adzan, jadwal sholat, dan banyak fitur islami lainnya.",
+ feat:["114 surah, tajwid berwarna + panduan warna","Murottal 9 qari + fitur Ikuti Ayat","Pengingat adzan 19 suara muadzin","Jadwal sholat, kiblat, zikir & doa harian","Profil, XP, level, dan 7 tema aplikasi"],
+ url:"https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Al-Quran-Arool.apk"},
+{id:"best",cat:"game",tag:"🎮 Game Online",name:"Who Is The Best?",ver:"v1.0",size:73.1,sizeTxt:"73,1 MB",order:2,img:"assets/who-is-the-best.jpg",alt:"Preview game Who Is The Best?",
+ desc:"Game balapan rintangan online yang seru — 8 pemain berlomba melewati rintangan, 3 ronde eliminasi 8 ke 6 ke 3 ke 1. Siapa yang jadi yang terbaik?",
+ feat:["Main online: room cepat & kode room","6 arena bertema + banyak skin keren","Event kalender 10 tahun & battle pass","Musik original kualitas HD","Ringan dan lancar di HP kentang"],
+ url:"https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Who-Is-The-Best.apk"},
+{id:"cacing",cat:"game",tag:"🐛 Game Santai",name:"Pepet Cacing By Arul",ver:"v1.1",size:14.9,sizeTxt:"14,9 MB",order:1,img:"assets/pepet-cacing.jpg",alt:"Preview game Pepet Cacing By Arul",
+ desc:"Game cacing IO di arena besar — makan, membesar, dan pepet cacing lawan sampai tumbang. Seru dimainkan sendiri maupun mabar bareng teman.",
+ feat:["Lawan bot + mabar Bluetooth 2 pemain","8 skin & 4 latar arena","Musik dan efek suara seru","Ringan, lancar di HP kentang"],
+ url:"https://github.com/arulyoungprod/arulyoungprod.github.io/releases/download/v1.0/Pepet-Cacing-By-Arul.apk"}
+];
+var SOON=[
+{icon:"🎰",name:"PetKoPeng 999",desc:"Game hiburan koin virtual dengan 6 permainan seru, bonus harian, dan misi. Koin hanya untuk hiburan, bukan uang sungguhan."},
+{icon:"🎵",name:"Aplikasi Visualizer Musik",desc:"Visualizer musik keren untuk lagu favoritmu: banyak gaya visual, rasio 16:9 & 9:16, rekam video dan simpan gambar."},
+{icon:"🌐",name:"Arul Online",desc:"Aplikasi online ringan: cuaca Jakarta langsung, fakta unik acak, dan tautan resmi Arul Young Prod."}
+];
+var THEMES=[
+{id:"zamrud",name:"Zamrud Emas",g:"linear-gradient(135deg,#10b981,#e8c15a)"},
+{id:"neon",name:"Neon Ungu",g:"linear-gradient(135deg,#a855f7,#ec4899)"},
+{id:"sunset",name:"Sunset",g:"linear-gradient(135deg,#f97316,#ef4444)"},
+{id:"samudra",name:"Samudra",g:"linear-gradient(135deg,#0ea5e9,#22d3ee)"},
+{id:"permen",name:"Permen",g:"linear-gradient(135deg,#ec4899,#a78bfa)"},
+{id:"hitam",name:"Hitam Emas",g:"linear-gradient(135deg,#3a2f10,#e8c15a)"}
+];
+var FAQS=[
+{q:"Bagaimana cara instal aplikasinya?",a:"Tekan tombol Download APK, buka file hasil unduhan, izinkan instal dari sumber tidak dikenal bila diminta, lalu tekan Instal. Butuh Android 8.0 ke atas."},
+{q:"Apakah aplikasinya aman?",a:"Aman. Semua APK di halaman ini adalah file resmi dari Arul Young Prod yang sama dengan yang dibagikan langsung oleh pembuatnya. Unduh hanya dari website resmi ini ya."},
+{q:"Apakah gratis?",a:"Ya, semua aplikasi di sini gratis diunduh dan dipakai. Di Al Qur'an Arool ada tema Pro opsional dan donasi sukarela, tapi fitur utamanya gratis."},
+{q:"Bagaimana cara update ke versi terbaru?",a:"Unduh APK terbaru dari halaman ini lalu instal menimpa versi lama. Data seperti profil dan XP tetap tersimpan karena aplikasinya sama."},
+{q:"HP saya kentang, apakah lancar?",a:"Aplikasi dibuat ringan untuk HP kelas Helio P35 / Android 9. Who Is The Best? paling besar (73,1 MB) karena musik dan gambar HD-nya."}
+];
+function $(id){return document.getElementById(id)}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+var toastTimer=null;
+function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},2600)}
+function copyText(txt,msg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast(msg)},function(){fallbackCopy(txt,msg)})}
+  else fallbackCopy(txt,msg);
+}
+function fallbackCopy(txt,msg){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(msg)}catch(e){toast("Salin manual: "+txt)}document.body.removeChild(ta)}
+
+/* Tema + mode + animasi (tersimpan) */
+var root=document.documentElement;
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function setTheme(id){root.setAttribute("data-theme",id);save("ayp-theme",id);
+  var btns=document.querySelectorAll(".theme-opt");for(var i=0;i<btns.length;i++)btns[i].classList.toggle("active",btns[i].dataset.theme===id);}
+function setMode(m){root.setAttribute("data-mode",m);save("ayp-mode",m);$("modeBtn").textContent=(m==="light"?"☀️ Terang":"🌙 Gelap");}
+var animOn=load("ayp-anim")!=="off";
+function setAnim(on){animOn=on;save("ayp-anim",on?"on":"off");document.body.classList.toggle("no-anim",!on);$("animBtn").textContent=on?"✨ Animasi":"⏸ Animasi Mati";if(on)startParticles();else stopParticles();}
+var themeRow=$("themeRow");
+THEMES.forEach(function(t){var b=document.createElement("button");b.className="theme-opt";b.dataset.theme=t.id;
+  b.innerHTML='<span class="sw" style="background:'+t.g+'"></span>'+esc(t.name);
+  b.onclick=function(){setTheme(t.id);toast("🎨 Tema "+t.name+" aktif")};themeRow.appendChild(b);});
+$("modeBtn").onclick=function(){var m=root.getAttribute("data-mode")==="light"?"dark":"light";setMode(m);toast(m==="light"?"☀️ Mode terang":"🌙 Mode gelap")};
+$("animBtn").onclick=function(){setAnim(!animOn);toast(animOn?"✨ Animasi menyala":"⏸ Animasi dimatikan")};
+
+/* Kartu aplikasi + filter/cari/urut */
+var curFilter="semua",curSearch="",curSort="terbaru";
+function appCard(a){
+  var el=document.createElement("article");el.className="card reveal";el.dataset.id=a.id;
+  el.innerHTML='<div class="card-in"><div class="imgwrap"><span class="tag">'+esc(a.tag)+'</span><img src="'+a.img+'" alt="'+esc(a.alt)+'" loading="lazy"></div>'+
+   '<div class="body"><h3>'+esc(a.name)+'</h3><div class="meta">'+esc(a.ver)+' • '+a.sizeTxt+'</div><p>'+esc(a.desc)+'</p>'+
+   '<ul class="feat">'+a.feat.slice(0,3).map(function(f){return "<li>"+esc(f)+"</li>"}).join("")+"</ul>"+
+   '<div class="card-btns"><a class="dl" href="'+a.url+'">⬇ Download APK</a><button class="detail-btn" data-detail="'+a.id+'">Detail</button></div></div></div>';
+  return el;
+}
+function renderApps(){
+  var list=APPS.filter(function(a){
+    var okF=curFilter==="semua"||a.cat===curFilter;
+    var okS=(a.name+" "+a.desc+" "+a.tag).toLowerCase().indexOf(curSearch)>-1;
+    return okF&&okS;});
+  if(curSort==="nama")list.sort(function(x,y){return x.name.localeCompare(y.name)});
+  else if(curSort==="kecil")list.sort(function(x,y){return x.size-y.size});
+  else if(curSort==="besar")list.sort(function(x,y){return y.size-x.size});
+  else list.sort(function(x,y){return y.order-x.order});
+  var grid=$("appGrid");grid.innerHTML="";
+  list.forEach(function(a){grid.appendChild(appCard(a))});
+  $("emptyMsg").style.display=list.length?"none":"block";
+  bindCards();observeReveals();
+}
+function bindCards(){
+  var btns=document.querySelectorAll("[data-detail]");
+  for(var i=0;i<btns.length;i++)btns[i].onclick=function(){openModal(this.dataset.detail)};
+  var cards=document.querySelectorAll("#appGrid .card");
+  for(var j=0;j<cards.length;j++)attachTilt(cards[j]);
+}
+function attachTilt(card){
+  card.addEventListener("pointermove",function(e){
+    if(!animOn||e.pointerType==="touch")return;
+    var r=card.getBoundingClientRect();
+    var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform="perspective(800px) rotateY("+(x*9)+"deg) rotateX("+(-y*9)+"deg) translateY(-4px)";});
+  card.addEventListener("pointerleave",function(){card.style.transform=""});
+}
+$("chips").addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;
+  var all=document.querySelectorAll(".chip");for(var i=0;i<all.length;i++)all[i].classList.remove("active");
+  b.classList.add("active");curFilter=b.dataset.filter;
+  if(curFilter==="segera"){$("segera").scrollIntoView({behavior:"smooth"});curFilter="semua";}
+  renderApps();});
+$("searchBox").addEventListener("input",function(){curSearch=this.value.trim().toLowerCase();renderApps()});
+$("sortSel").addEventListener("change",function(){curSort=this.value;renderApps();toast("↕ Urutan diubah")});
+
+/* Segera hadir */
+var soonGrid=$("soonGrid");
+SOON.forEach(function(s){
+  var el=document.createElement("article");el.className="card soon-card reveal";
+  var wa="https://wa.me/?text="+encodeURIComponent("Halo Arul Young Prod! Saya menunggu aplikasi "+s.name+" di "+SITE);
+  el.innerHTML='<div class="card-in"><div class="imgwrap"><span>'+s.icon+'</span></div><div class="body">'+
+   '<h3>'+esc(s.name)+'</h3><div class="meta">🚀 Segera Hadir</div><p>'+esc(s.desc)+'</p>'+
+   '<div class="card-btns"><a class="remind" href="'+wa+'" target="_blank" rel="noopener">🔔 Ingatkan Saya</a></div></div></div>';
+  soonGrid.appendChild(el);});
+
+/* Modal detail */
+var modalApp=null;
+function openModal(id){
+  var a=APPS.filter(function(x){return x.id===id})[0];if(!a)return;modalApp=a;
+  $("mImg").src=a.img;$("mImg").alt=a.alt;$("mTitle").textContent=a.name;
+  $("mMeta").textContent=a.ver+" • "+a.sizeTxt+" • Android 8.0 ke atas";
+  $("mDesc").textContent=a.desc;
+  $("mFeat").innerHTML=a.feat.map(function(f){return "<li>"+esc(f)+"</li>"}).join("");
+  $("mDl").href=a.url;
+  $("mWa").href="https://wa.me/?text="+encodeURIComponent("Download "+a.name+" ("+a.ver+", "+a.sizeTxt+") gratis di "+SITE);
+  $("modalBg").classList.add("open");document.body.style.overflow="hidden";
+}
+function closeModal(){$("modalBg").classList.remove("open");document.body.style.overflow=""}
+$("mClose").onclick=closeModal;
+$("modalBg").addEventListener("click",function(e){if(e.target===this)closeModal()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
+$("mCopy").onclick=function(){if(modalApp)copyText(modalApp.url,"🔗 Link download disalin")};
+$("mDl").addEventListener("click",function(){toast("⬇ Mengunduh "+(modalApp?modalApp.name:"")+"…")});
+
+/* FAQ */
+var faqList=$("faqList");
+FAQS.forEach(function(f){
+  var item=document.createElement("div");item.className="faq-item reveal";
+  item.innerHTML='<button class="faq-q">'+esc(f.q)+'<span class="arr">▾</span></button><div class="faq-a"><p>'+esc(f.a)+'</p></div>';
+  var q=item.querySelector(".faq-q"),a=item.querySelector(".faq-a");
+  q.onclick=function(){var open=item.classList.contains("open");
+    var all=document.querySelectorAll(".faq-item");for(var i=0;i<all.length;i++){all[i].classList.remove("open");all[i].querySelector(".faq-a").style.maxHeight="0"}
+    if(!open){item.classList.add("open");a.style.maxHeight=a.scrollHeight+"px"}};
+  faqList.appendChild(item);});
+
+/* Bagikan website */
+var shareTxt="Download aplikasi & game Android gratis karya Arul Irwansyah di Arul Young Prod: ";
+$("shareWa").href="https://wa.me/?text="+encodeURIComponent(shareTxt+SITE);
+$("shareTg").href="https://t.me/share/url?url="+encodeURIComponent(SITE)+"&text="+encodeURIComponent(shareTxt);
+$("copySite").onclick=function(){copyText(SITE,"🔗 Link website disalin, siap dibagikan")};
+
+/* Reveal saat scroll */
+var io=null;
+function observeReveals(){
+  var els=document.querySelectorAll(".reveal:not(.in)");
+  if(!("IntersectionObserver" in window)){for(var i=0;i<els.length;i++)els[i].classList.add("in");return}
+  if(!io)io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{threshold:.12});
+  for(var j=0;j<els.length;j++)io.observe(els[j]);
+}
+
+/* Tagline mengetik bergantian */
+var LINES=["Aplikasi & game Android karya Arul Irwansyah 🇮🇩","Al Qur'an Arool — tajwid berwarna & murottal 9 qari 🕌","Who Is The Best? — balapan rintangan online 🎮","Pepet Cacing — seru, ringan, mabar Bluetooth 🐛","Gratis diunduh, ringan di HP, dibuat sepenuh hati ❤️"];
+var li=0,ci=0,del=false,typedEl=$("typed");
+function typeTick(){
+  if(!animOn){typedEl.textContent=LINES[0];return}
+  var line=LINES[li];
+  typedEl.textContent=line.slice(0,ci);
+  var wait=del?26:52;
+  if(!del){ci++;if(ci>line.length){del=true;wait=2100}}
+  else{ci--;if(ci===0){del=false;li=(li+1)%LINES.length;wait=380}}
+  setTimeout(typeTick,wait);
+}
+
+/* Counter statistik */
+function runCounters(){
+  var els=document.querySelectorAll(".count");
+  els.forEach(function(el){var to=+el.dataset.to,t0=null;
+    function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1300,1);el.textContent=Math.round(to*p);if(p<1)requestAnimationFrame(step)}
+    if(animOn)requestAnimationFrame(step);else el.textContent=to;});
+}
+
+/* Partikel ringan */
+var cv=$("particles"),ctx=cv.getContext("2d"),parts=[],raf=null,W=0,H=0;
+function sizeCanvas(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight}
+function makeParts(){var n=Math.min(46,Math.floor(W/26));parts=[];
+  for(var i=0;i<n;i++)parts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.7,s:Math.random()*.45+.14,ph:Math.random()*6.28});}
+function drawParts(t){
+  ctx.clearRect(0,0,W,H);
+  var col=getComputedStyle(root).getPropertyValue("--a2").trim()||"#e8c15a";
+  ctx.fillStyle=col;
+  for(var i=0;i<parts.length;i++){var p=parts[i];
+    p.y-=p.s;p.x+=Math.sin(t/1400+p.ph)*.25;
+    if(p.y<-6){p.y=H+6;p.x=Math.random()*W}
+    ctx.globalAlpha=.28+.3*Math.abs(Math.sin(t/900+p.ph));
+    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.29);ctx.fill();}
+  ctx.globalAlpha=1;
+  raf=requestAnimationFrame(drawParts);
+}
+function startParticles(){if(raf||!animOn)return;sizeCanvas();makeParts();raf=requestAnimationFrame(drawParts)}
+function stopParticles(){if(raf)cancelAnimationFrame(raf);raf=null;ctx.clearRect(0,0,W,H)}
+window.addEventListener("resize",function(){if(animOn){sizeCanvas();makeParts()}});
+document.addEventListener("visibilitychange",function(){if(document.hidden)stopParticles();else if(animOn)startParticles()});
+
+/* Tombol ke atas */
+var toTop=$("toTop");
+window.addEventListener("scroll",function(){toTop.classList.toggle("show",window.scrollY>520)},{passive:true});
+toTop.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+
+/* Mulai */
+setTheme(load("ayp-theme")||"zamrud");
+setMode(load("ayp-mode")||"dark");
+renderApps();observeReveals();runCounters();typeTick();
+setAnim(animOn);
+if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches&&load("ayp-anim")===null)setAnim(false);
+</script>
 </body>
 </html>
